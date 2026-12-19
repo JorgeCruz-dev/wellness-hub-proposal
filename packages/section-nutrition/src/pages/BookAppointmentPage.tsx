@@ -3,7 +3,7 @@ import { Link, Navigate, useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { Calendar, Clock } from 'lucide-react';
 import type { AppointmentInput } from '@wellness/contracts';
-import { Button, Card, ErrorState, Input, LoadingState } from '@wellness/ui';
+import { Button, Card, ErrorState, Input, LoadingState, snackbar } from '@wellness/ui';
 import { useBookAppointment, useMyNutrition } from '../api';
 import { paths } from '../paths';
 
@@ -32,7 +32,7 @@ export function BookAppointmentPage() {
       <h2 className="text-2xl font-medium text-ink-strong">{t('book.title')}</h2>
       <p className="mt-2 text-ink-muted">{t('book.text')}</p>
       <Card className="mt-6 p-8">
-        <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-6">
+        <form onSubmit={handleSubmit(onSubmit, () => snackbar.show({ tone: 'warning', message: t('common:snackbar.invalid') }))} noValidate className="space-y-6">
           <div className="grid gap-5 sm:grid-cols-2">
             <div className="flex items-end gap-3">
               <Calendar className="mb-3 size-5 shrink-0 text-section-nutrition" aria-hidden />

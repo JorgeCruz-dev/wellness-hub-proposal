@@ -1,10 +1,50 @@
 {
   "title": "Salud mental",
   "description": "Registra cómo te sientes y encuentra apoyo cuando lo necesites.",
-  "planned": [
-    "Registro diario de ánimo",
-    "Gráfica del historial de ánimo",
-    "Biblioteca de recursos",
-    "Reservar una sesión con un consejero"
-  ]
+  "tabs": { "checkIn": "Registro", "guides": "Guías de autoayuda", "support": "Pedir apoyo" },
+  "privacy": "Tus registros son privados. Solo tú puedes verlos; ni el equipo de bienestar ni tu jefe los ven.",
+  "moods": { "1": "Muy mal", "2": "Bajo", "3": "Regular", "4": "Bien", "5": "Excelente" },
+  "tags": { "work": "Trabajo", "sleep": "Sueño", "family": "Familia", "health": "Salud", "social": "Vida social", "money": "Dinero" },
+  "checkIn": {
+    "title": "Registro de hoy",
+    "question": "¿Cómo te sientes hoy?",
+    "tags": "¿Qué está influyendo? (opcional)",
+    "note": "Nota (opcional)",
+    "notePlaceholder": "Algo que quieras recordar de hoy",
+    "save": "Guardar registro",
+    "update": "Guardar cambios",
+    "done": "Hoy te sientes: {{mood}}",
+    "edit": "Cambiar"
+  },
+  "lowMood": {
+    "title": "Lamentamos que hoy sea difícil",
+    "text": "Hablar con alguien puede ayudar. El apoyo confidencial es gratuito y está disponible en todo momento.",
+    "cta": "Ver opciones de apoyo"
+  },
+  "stats": {
+    "checkIns": "Registros",
+    "last7": "Últimos 7 días",
+    "average": "Ánimo promedio",
+    "topTags": "Más frecuente: {{tags}}"
+  },
+  "trend": { "title": "Tu ánimo, últimos 14 días", "text": "Los días sin registro quedan como un hueco.", "none": "Sin registro" },
+  "history": { "title": "Registros recientes", "delete": "Eliminar registro" },
+  "guides": { "title": "Guías de autoayuda", "text": "Lecturas breves revisadas por el equipo de bienestar." },
+  "support": { "title": "Apoyo confidencial" },
+  "modes": { "video": "Videollamada", "phone": "Llamada telefónica", "in_person": "En persona" },
+  "request": {
+    "title": "Solicita una sesión de orientación",
+    "text": "Un psicólogo te contactará para confirmar el horario. Tu solicitud es confidencial y no se comparte con tu jefe.",
+    "date": "Fecha preferida",
+    "dateError": "Elige hoy o un día posterior",
+    "mode": "¿Cómo prefieres la sesión?",
+    "note": "¿Algo que debamos saber? (opcional)",
+    "notePlaceholder": "Por ejemplo, el mejor horario para llamarte",
+    "submit": "Enviar solicitud",
+    "sent": "Solicitud enviada. Un psicólogo te contactará.",
+    "mine": "Mis solicitudes",
+    "none": "No tienes solicitudes de sesión.",
+    "cancel": "Cancelar solicitud",
+    "status": { "requested": "Solicitada", "confirmed": "Confirmada" }
+  }
 }

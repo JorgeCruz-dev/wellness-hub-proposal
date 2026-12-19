@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight } from 'lucide-react';
 import type { ConsultationInput } from '@wellness/contracts';
-import { Button, Card, ErrorState, LoadingState } from '@wellness/ui';
+import { Button, Card, ErrorState, LoadingState, snackbar } from '@wellness/ui';
 import { useCreateConsultation, useMyNutrition, useUpdateConsultation } from '../api';
 import { ConsultationFields } from '../components/ConsultationFields';
 import { paths } from '../paths';
@@ -39,7 +39,7 @@ export function ConsultationPage() {
       <h2 className="text-2xl font-medium text-ink-strong">{existing ? t('consultation.editTitle') : t('consultation.title')}</h2>
       <p className="mt-2 text-ink-muted">{t('consultation.text')}</p>
       <Card className="mt-6 p-8">
-        <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-6">
+        <form onSubmit={handleSubmit(onSubmit, () => snackbar.show({ tone: 'warning', message: t('common:snackbar.invalid') }))} noValidate className="space-y-6">
           <ConsultationFields register={register} errors={formState.errors} idPrefix="consultation" />
           {failed && <ErrorState title={t('common:state.error')} retryLabel="" />}
           <div className="flex flex-wrap items-center justify-end gap-3 border-t border-line pt-6">

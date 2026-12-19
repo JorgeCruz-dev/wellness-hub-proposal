@@ -13,7 +13,10 @@
   "controls": {
     "language": "Idioma",
     "role": "Ver como",
-    "roles": { "user": "Colaborador", "admin": "Administrador" },
+    "roles": {
+      "user": "Colaborador",
+      "admin": "Administrador"
+    },
     "theme": "Cambiar modo oscuro",
     "reset": "Restablecer datos de demo",
     "resetDone": "Se restablecieron los datos de demo"
@@ -36,14 +39,24 @@
     "description": "Revisa el contenido de todas las áreas antes de que lo vean los colaboradores. Solo lo publicado es visible para ellos.",
     "filter": "Estado",
     "all": "Todos",
-    "columns": { "title": "Título", "area": "Área", "type": "Tipo", "status": "Estado", "actions": "Acciones" },
+    "columns": {
+      "title": "Título",
+      "area": "Área",
+      "type": "Tipo",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
     "submit": "Enviar a revisión",
     "approve": "Publicar",
     "unpublish": "Despublicar",
     "delete": "Eliminar",
     "empty": "No hay contenido con este estado"
   },
-  "status": { "draft": "Borrador", "in_review": "En revisión", "published": "Publicado" },
+  "status": {
+    "draft": "Borrador",
+    "in_review": "En revisión",
+    "published": "Publicado"
+  },
   "contentType": {
     "resource": "Recurso",
     "lesson": "Lección",
@@ -63,8 +76,164 @@
   },
   "errors": {
     "forbiddenTitle": "Esta página es para administradores",
-    "forbiddenText": "Cambia la vista a Administrador en el encabezado para verla.",
+    "forbiddenText": "Inicia sesión con una cuenta de administrador para verla.",
     "notFoundTitle": "Página no encontrada",
     "backHome": "Volver al inicio"
+  },
+  "landing": {
+    "eyebrow": "Programa de bienestar para colaboradores",
+    "title": "Tu bienestar, en un solo lugar",
+    "subtitle": "Salud mental, ejercicio, nutrición, meditación y finanzas personales, juntos en un espacio personal para cada colaborador.",
+    "signIn": "Iniciar sesión",
+    "openApp": "Abrir la app",
+    "explore": "Ver qué incluye",
+    "ssoNote": "Inicia sesión con tu cuenta corporativa de Windows. Sin contraseñas nuevas.",
+    "preview": {
+      "greeting": "Hola, Ana",
+      "streak": "Racha de 5 días",
+      "score": "Índice de bienestar",
+      "scoreHint": "Según tu actividad de esta semana"
+    },
+    "areasTitle": "Cinco áreas, un ecosistema",
+    "areasText": "Cada área tiene sus propias herramientas y contenidos, y todas alimentan el mismo tablero personal.",
+    "features": {
+      "mental-health": [
+        "Registro de estado de ánimo",
+        "Guías de autoayuda",
+        "Contactos de apoyo confidencial"
+      ],
+      "exercise": [
+        "Planes de entrenamiento por nivel",
+        "Registra tus entrenamientos",
+        "Meta semanal de actividad"
+      ],
+      "nutrition": [
+        "Consulta nutricional e IMC",
+        "Plan de alimentación personal",
+        "Agenda con nutrióloga"
+      ],
+      "meditation": [
+        "Sesiones guiadas por objetivo",
+        "Temporizador con guía de respiración",
+        "Rachas de atención plena"
+      ],
+      "finance": [
+        "Lecciones breves de finanzas",
+        "Herramientas de presupuesto y ahorro",
+        "Prestaciones explicadas"
+      ]
+    },
+    "howTitle": "Cómo funciona",
+    "steps": {
+      "signIn": {
+        "title": "Inicia sesión con tu cuenta corporativa",
+        "text": "Inicio de sesión único con la cuenta de Windows que ya usas en el trabajo. Nada nuevo que configurar."
+      },
+      "plan": {
+        "title": "Recibe tu plan personal",
+        "text": "Responde unas preguntas en cada área y recibe sugerencias, planes y contenidos para ti."
+      },
+      "progress": {
+        "title": "Sigue tu avance",
+        "text": "Consulta tu índice, rachas y metas semanales en un tablero que solo tú puedes ver."
+      }
+    },
+    "principlesTitle": "Pensado para los colaboradores",
+    "principles": {
+      "private": {
+        "title": "Personal y privado",
+        "text": "Tu tablero es tuyo. Sin rankings ni tablas de posiciones por equipo."
+      },
+      "reviewed": {
+        "title": "Contenido revisado",
+        "text": "El equipo de bienestar revisa cada artículo, plan y sesión antes de publicarlo."
+      },
+      "languages": {
+        "title": "Inglés y español",
+        "text": "Cambia de idioma cuando quieras, en cualquier página."
+      },
+      "accessible": {
+        "title": "Cómodo de usar",
+        "text": "Funciona con teclado, contraste legible y modo claro u oscuro."
+      }
+    },
+    "closingTitle": "¿Listo para empezar?",
+    "closingText": "Inicia sesión con tu cuenta corporativa y arma tu primer plan en minutos."
+  },
+  "auth": {
+    "title": "Inicia sesión en Wellbeing Hub",
+    "subtitle": "Usa tu cuenta corporativa, la misma con la que entras a Windows y al correo.",
+    "points": {
+      "noPassword": "La app nunca ve tu contraseña. La valida la página de inicio de sesión de la empresa.",
+      "sameAccount": "Si ya iniciaste sesión en el trabajo, puede que entres directo.",
+      "private": "Solo se comparten con la app tu nombre, correo, área y grupos de acceso."
+    },
+    "cardTitle": "Inicio de sesión único corporativo",
+    "cardText": "Te enviaremos a la página de inicio de sesión de tu empresa y volverás aquí.",
+    "ssoButton": "Iniciar sesión con tu cuenta corporativa",
+    "help": "¿Problemas para entrar? Contacta a la Mesa de Servicio de TI.",
+    "demoNote": "Modo demo: el inicio de sesión corporativo es simulado. En la siguiente pantalla eliges una cuenta ficticia de colaborador o de administrador.",
+    "signedOut": "Cerraste sesión.",
+    "signOut": "Cerrar sesión",
+    "signingOut": "Cerrando sesión…",
+    "signedInWith": "Sesión iniciada con tu cuenta corporativa como {{role}}"
+  },
+  "idp": {
+    "banner": "Proveedor de identidad simulado para la demo",
+    "org": "Directorio corporativo",
+    "title": "Iniciar sesión",
+    "text": "En producción, esta es la página de inicio de sesión de tu empresa, donde escribes tus credenciales de Windows. Para la demo, elige una cuenta.",
+    "pick": "Elige una cuenta",
+    "showAssertion": "Ver qué se envía a la app (atributos SAML)",
+    "hideAssertion": "Ocultar atributos SAML",
+    "assertionHint": "Aserción SAML firmada, solo atributos:",
+    "mapping": "Grupo {{group}} → rol en la app: {{role}}",
+    "continue": "Continuar",
+    "signingIn": "Iniciando sesión…",
+    "cancel": "Regresar",
+    "failed": "No se pudo iniciar sesión. Inténtalo de nuevo.",
+    "footer": "Cuentas ficticias. No se usan ni se guardan credenciales reales."
+  },
+  "snackbar": {
+    "saved": "Guardado",
+    "error": "Algo salió mal. Inténtalo de nuevo.",
+    "invalid": "Revisa los campos marcados e inténtalo de nuevo.",
+    "close": "Cerrar mensaje",
+    "auth": {
+      "signedIn": "Sesión iniciada"
+    },
+    "mental": {
+      "checkInSaved": "Registro guardado",
+      "checkInDeleted": "Registro eliminado",
+      "requestSent": "Solicitud enviada. Un consejero te contactará.",
+      "requestCancelled": "Solicitud cancelada"
+    },
+    "finance": {
+      "quizSaved": "Resultado del cuestionario guardado",
+      "budgetSaved": "Presupuesto guardado",
+      "goalSaved": "Meta de ahorro guardada",
+      "goalDeleted": "Meta de ahorro eliminada"
+    },
+    "nutrition": {
+      "consultationSaved": "Consulta guardada",
+      "consultationUpdated": "Consulta actualizada",
+      "appointmentBooked": "Cita agendada",
+      "appointmentCancelled": "Cita cancelada"
+    },
+    "content": {
+      "statusChanged": "Estado del contenido actualizado",
+      "created": "Contenido creado",
+      "deleted": "Contenido eliminado"
+    },
+    "exercise": {
+      "workoutSaved": "Entrenamiento guardado",
+      "workoutDeleted": "Entrenamiento eliminado",
+      "planStarted": "Plan iniciado",
+      "planLeft": "Saliste del plan",
+      "goalSaved": "Meta semanal actualizada"
+    },
+    "meditation": {
+      "sessionSaved": "Sesión guardada en tu racha"
+    }
   }
 }

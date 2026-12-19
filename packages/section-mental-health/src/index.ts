@@ -11,5 +11,5 @@ export const MentalHealthSection: SectionDefinition = {
   accent: 'var(--color-section-mental-health)',
   namespace: 'mental-health',
   translations: { en, es },
-  Page: lazy(() => import('./MentalHealthPage')),
+  Page: lazy(() => import('./MentalHealthSection')),
 };

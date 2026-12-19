@@ -77,3 +77,20 @@
 
   --radius-card: 0.75rem;
 }
+
+/* Snackbar: slides up from the bottom of the page, then counts down 10 seconds. */
+@keyframes wp-snackbar-in {
+  from { opacity: 0; transform: translateY(100%); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes wp-snackbar-countdown {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+.wp-snackbar { animation: wp-snackbar-in 200ms ease-out; }
+.wp-snackbar-countdown { animation-name: wp-snackbar-countdown; animation-timing-function: linear; animation-fill-mode: forwards; }
+[data-snackbar]:hover .wp-snackbar-countdown,
+[data-snackbar]:focus-within .wp-snackbar-countdown { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .wp-snackbar { animation: none; }
+}

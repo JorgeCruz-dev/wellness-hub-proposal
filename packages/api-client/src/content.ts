@@ -33,7 +33,7 @@ export const useAdminContent = (status: ContentStatus | 'all') =>
 
 export const useChangeContentStatus = () => {
   const client = useQueryClient();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.content.statusChanged' },
     mutationFn: ({ id, status }: { id: string; status: ContentStatus }) =>
       api.put(`/api/admin/content/${id}/status`, ContentItem, { status }),
     onSuccess: () => client.invalidateQueries({ queryKey: ['content'] }),
@@ -42,7 +42,7 @@ export const useChangeContentStatus = () => {
 
 export const useCreateContent = () => {
   const client = useQueryClient();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.content.created' },
     mutationFn: (input: ContentItemInput) => api.post('/api/admin/content', ContentItem, input),
     onSuccess: () => client.invalidateQueries({ queryKey: ['content'] }),
   });
@@ -50,7 +50,7 @@ export const useCreateContent = () => {
 
 export const useDeleteContent = () => {
   const client = useQueryClient();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.content.deleted' },
     mutationFn: (id: string) => api.delete(`/api/admin/content/${id}`),
     onSuccess: () => client.invalidateQueries({ queryKey: ['content'] }),
   });

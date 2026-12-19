@@ -16,5 +16,11 @@
     "summary": { "en": "A short guided breathing session.", "es": "Una breve sesión guiada de respiración." } },
   { "id": "c6", "section": "finance", "type": "lesson", "status": "in_review", "author": "Luis Ramírez", "createdAt": "2026-12-14T17:45:00.000Z",
     "title": { "en": "Building an emergency fund", "es": "Cómo crear un fondo de emergencia" },
-    "summary": { "en": "How much to save and where to keep it.", "es": "Cuánto ahorrar y dónde guardarlo." } }
+    "summary": { "en": "How much to save and where to keep it.", "es": "Cuánto ahorrar y dónde guardarlo." } },
+  { "id": "c7", "section": "mental-health", "type": "resource", "status": "published", "author": "Luis Ramírez", "createdAt": "2026-11-20T15:00:00.000Z",
+    "title": { "en": "Sleep better on workdays", "es": "Duerme mejor entre semana" },
+    "summary": { "en": "A wind-down routine and what to avoid before bed.", "es": "Una rutina para desconectarte y qué evitar antes de dormir." } },
+  { "id": "c8", "section": "mental-health", "type": "lesson", "status": "published", "author": "Luis Ramírez", "createdAt": "2026-12-01T15:00:00.000Z",
+    "title": { "en": "How to support a colleague who is struggling", "es": "Cómo apoyar a un compañero que la está pasando mal" },
+    "summary": { "en": "Notice, ask, listen and point to help.", "es": "Observa, pregunta, escucha y orienta hacia la ayuda." } }
 ]

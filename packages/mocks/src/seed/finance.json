@@ -1,0 +1,107 @@
+{
+  "lessons": [
+    {
+      "id": "l-budget", "topic": "basics", "minutes": 6,
+      "title": { "en": "Build a budget that works", "es": "Arma un presupuesto que funcione" },
+      "summary": { "en": "The 50/30/20 rule and how to adapt it to your income.", "es": "La regla 50/30/20 y cómo adaptarla a tu ingreso." },
+      "body": {
+        "en": ["A budget is a plan for your money before the month starts, not a record of what already happened.", "A simple starting point is 50/30/20: about 50% of your take-home pay for needs (rent, food, transport), 30% for wants (eating out, streaming, trips) and 20% for savings and paying down debt.", "If your needs are above 50%, that's common. Start by protecting the savings part, even if it's 5%, and adjust the wants first."],
+        "es": ["Un presupuesto es un plan para tu dinero antes de que empiece el mes, no un registro de lo que ya pasó.", "Un buen punto de partida es 50/30/20: alrededor de 50% de tu ingreso neto para necesidades (renta, comida, transporte), 30% para gustos (salir a comer, streaming, viajes) y 20% para ahorro y pagar deudas.", "Si tus necesidades pasan de 50%, es normal. Empieza por proteger la parte de ahorro, aunque sea 5%, y ajusta primero los gustos."]
+      },
+      "quiz": [
+        { "answer": 1,
+          "question": { "en": "In the 50/30/20 rule, what is the 20% for?", "es": "En la regla 50/30/20, ¿para qué es el 20%?" },
+          "options": { "en": ["Rent and food", "Savings and paying down debt", "Eating out and trips"], "es": ["Renta y comida", "Ahorro y pagar deudas", "Salir a comer y viajes"] },
+          "explanation": { "en": "The 20% protects your future: savings, emergency fund and extra debt payments.", "es": "El 20% protege tu futuro: ahorro, fondo de emergencia y pagos extra a deudas." } },
+        { "answer": 0,
+          "question": { "en": "Your needs take 60% of your income. What should you adjust first?", "es": "Tus necesidades ocupan 60% de tu ingreso. ¿Qué ajustas primero?" },
+          "options": { "en": ["Wants", "Savings", "Nothing, budgets don't work"], "es": ["Los gustos", "El ahorro", "Nada, los presupuestos no sirven"] },
+          "explanation": { "en": "Keep some savings, even small, and trim the wants.", "es": "Conserva algo de ahorro, aunque sea poco, y recorta los gustos." } }
+      ]
+    },
+    {
+      "id": "l-emergency", "topic": "saving", "minutes": 5,
+      "title": { "en": "Your emergency fund", "es": "Tu fondo de emergencia" },
+      "summary": { "en": "How much to keep, where to keep it and how to start.", "es": "Cuánto guardar, dónde tenerlo y cómo empezar." },
+      "body": {
+        "en": ["An emergency fund covers surprises like a car repair or a medical bill, so you don't need a credit card for them.", "A common goal is 3 to 6 months of essential expenses. Start with a first goal of one month.", "Keep it somewhere safe and easy to reach, separate from your everyday account, so you are not tempted to spend it."],
+        "es": ["Un fondo de emergencia cubre imprevistos como una reparación del auto o un gasto médico, sin recurrir a la tarjeta de crédito.", "Una meta común es de 3 a 6 meses de gastos esenciales. Empieza con una primera meta de un mes.", "Guárdalo en un lugar seguro y de fácil acceso, separado de tu cuenta del día a día, para no gastarlo."]
+      },
+      "quiz": [
+        { "answer": 2,
+          "question": { "en": "A common emergency fund goal is…", "es": "Una meta común para el fondo de emergencia es…" },
+          "options": { "en": ["One week of expenses", "One year of salary", "3 to 6 months of essential expenses"], "es": ["Una semana de gastos", "Un año de sueldo", "De 3 a 6 meses de gastos esenciales"] },
+          "explanation": { "en": "3 to 6 months of essentials gives you room to react without debt.", "es": "De 3 a 6 meses de gastos esenciales te da margen para reaccionar sin endeudarte." } }
+      ]
+    },
+    {
+      "id": "l-debt", "topic": "debt", "minutes": 7,
+      "title": { "en": "Use credit cards wisely", "es": "Usa tu tarjeta de crédito con inteligencia" },
+      "summary": { "en": "Pay the full balance, avoid interest and choose a payoff method.", "es": "Paga el total, evita intereses y elige un método para salir de deudas." },
+      "body": {
+        "en": ["Paying the full statement balance each month means you pay no interest. Paying only the minimum can make a purchase cost much more.", "If you have several debts, two methods work: avalanche (pay the highest interest first, saves the most money) or snowball (pay the smallest balance first, builds motivation).", "Whatever you pick, keep paying the minimum on every card so you avoid late fees."],
+        "es": ["Pagar el total del estado de cuenta cada mes significa no pagar intereses. Pagar solo el mínimo puede hacer que una compra cueste mucho más.", "Si tienes varias deudas, hay dos métodos: avalancha (pagar primero la de mayor interés, ahorra más dinero) o bola de nieve (pagar primero el saldo más pequeño, da motivación).", "Elijas el que elijas, sigue pagando el mínimo de cada tarjeta para evitar cargos por atraso."]
+      },
+      "quiz": [
+        { "answer": 0,
+          "question": { "en": "Which method pays the highest-interest debt first?", "es": "¿Qué método paga primero la deuda con mayor interés?" },
+          "options": { "en": ["Avalanche", "Snowball", "Minimum payment"], "es": ["Avalancha", "Bola de nieve", "Pago mínimo"] },
+          "explanation": { "en": "Avalanche targets the highest rate first and saves the most interest.", "es": "La avalancha ataca primero la tasa más alta y ahorra más intereses." } },
+        { "answer": 1,
+          "question": { "en": "How do you avoid card interest completely?", "es": "¿Cómo evitas por completo los intereses de la tarjeta?" },
+          "options": { "en": ["Pay the minimum", "Pay the full statement balance", "Pay half"], "es": ["Pagar el mínimo", "Pagar el total del estado de cuenta", "Pagar la mitad"] },
+          "explanation": { "en": "Paying the full balance by the due date means no interest.", "es": "Pagar el total antes de la fecha límite significa cero intereses." } }
+      ]
+    },
+    {
+      "id": "l-benefits", "topic": "benefits", "minutes": 5,
+      "title": { "en": "Make the most of your benefits", "es": "Aprovecha tus prestaciones" },
+      "summary": { "en": "Savings fund, retirement account and other benefits, explained simply.", "es": "Fondo de ahorro, cuenta para el retiro y otras prestaciones, explicados de forma sencilla." },
+      "body": {
+        "en": ["Many employers offer a savings fund: you set aside a percentage of your salary and the company adds a matching amount. That match is part of your pay, so it's worth using.", "Your retirement account grows with contributions from you, your employer and the government. Check it at least once a year and make sure your beneficiaries are up to date.", "Ask HR for your benefits guide: the details in this lesson are general examples, not your actual plan."],
+        "es": ["Muchas empresas ofrecen un fondo de ahorro: apartas un porcentaje de tu sueldo y la empresa aporta una cantidad igual. Esa aportación es parte de tu pago, así que vale la pena usarla.", "Tu cuenta para el retiro crece con aportaciones tuyas, de tu empleador y del gobierno. Revísala al menos una vez al año y verifica que tus beneficiarios estén actualizados.", "Pide a Recursos Humanos tu guía de prestaciones: los detalles de esta lección son ejemplos generales, no tu plan real."]
+      },
+      "quiz": [
+        { "answer": 1,
+          "question": { "en": "Why is it worth joining a savings fund with a company match?", "es": "¿Por qué conviene entrar a un fondo de ahorro con aportación de la empresa?" },
+          "options": { "en": ["It has no benefit", "The match is extra money that's part of your pay", "It replaces your emergency fund"], "es": ["No tiene beneficio", "La aportación es dinero extra que forma parte de tu pago", "Sustituye tu fondo de emergencia"] },
+          "explanation": { "en": "Not using the match leaves part of your pay on the table.", "es": "No usar la aportación es dejar parte de tu pago sobre la mesa." } }
+      ]
+    },
+    {
+      "id": "l-investing", "topic": "investing", "minutes": 8,
+      "title": { "en": "Investing basics", "es": "Bases para invertir" },
+      "summary": { "en": "Risk, time and diversification before your first investment.", "es": "Riesgo, plazo y diversificación antes de tu primera inversión." },
+      "body": {
+        "en": ["Invest money you won't need for at least a few years, after your emergency fund is in place.", "Higher possible returns come with higher risk. Spreading your money across different investments (diversification) lowers the impact of any one of them.", "Watch fees: a small yearly fee adds up a lot over the years. This lesson is general education, not financial advice."],
+        "es": ["Invierte dinero que no vayas a necesitar en al menos algunos años, después de tener tu fondo de emergencia.", "Un mayor rendimiento posible viene con mayor riesgo. Repartir tu dinero en distintas inversiones (diversificar) reduce el impacto de cualquiera de ellas.", "Cuida las comisiones: una comisión anual pequeña suma mucho con los años. Esta lección es educación general, no asesoría financiera."]
+      },
+      "quiz": [
+        { "answer": 2,
+          "question": { "en": "What does diversification do?", "es": "¿Qué logra la diversificación?" },
+          "options": { "en": ["Guarantees returns", "Removes all risk", "Lowers the impact of any single investment"], "es": ["Garantiza rendimientos", "Elimina todo el riesgo", "Reduce el impacto de una sola inversión"] },
+          "explanation": { "en": "Diversifying spreads risk; nothing removes it completely.", "es": "Diversificar reparte el riesgo; nada lo elimina por completo." } }
+      ]
+    }
+  ],
+  "completed": [
+    { "lessonId": "l-budget", "score": 100 },
+    { "lessonId": "l-emergency", "score": 100 }
+  ],
+  "budget": {
+    "monthlyIncome": 32000,
+    "lines": [
+      { "id": "b1", "name": { "en": "Rent", "es": "Renta" }, "kind": "needs", "amount": 9500 },
+      { "id": "b2", "name": { "en": "Groceries", "es": "Despensa" }, "kind": "needs", "amount": 4200 },
+      { "id": "b3", "name": { "en": "Transport", "es": "Transporte" }, "kind": "needs", "amount": 1800 },
+      { "id": "b4", "name": { "en": "Utilities and phone", "es": "Servicios y celular" }, "kind": "needs", "amount": 1500 },
+      { "id": "b5", "name": { "en": "Eating out", "es": "Comer fuera" }, "kind": "wants", "amount": 3000 },
+      { "id": "b6", "name": { "en": "Subscriptions", "es": "Suscripciones" }, "kind": "wants", "amount": 600 },
+      { "id": "b7", "name": { "en": "Emergency fund", "es": "Fondo de emergencia" }, "kind": "savings", "amount": 3000 }
+    ]
+  },
+  "goals": [
+    { "id": "g1", "name": { "en": "Emergency fund", "es": "Fondo de emergencia" }, "target": 60000, "saved": 21000, "monthsAhead": 10 },
+    { "id": "g2", "name": { "en": "Vacation", "es": "Vacaciones" }, "target": 18000, "saved": 6500, "monthsAhead": 6 }
+  ]
+}

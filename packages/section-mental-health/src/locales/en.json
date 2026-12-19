@@ -1,10 +1,50 @@
 {
   "title": "Mental health",
   "description": "Check in with how you feel and find support when you need it.",
-  "planned": [
-    "Daily mood check-in",
-    "Mood history chart",
-    "Resources library",
-    "Book a session with a counselor"
-  ]
+  "tabs": { "checkIn": "Check-in", "guides": "Self-help guides", "support": "Get support" },
+  "privacy": "Your check-ins are private. Only you can see them; the wellness team and your manager never do.",
+  "moods": { "1": "Rough", "2": "Low", "3": "Okay", "4": "Good", "5": "Great" },
+  "tags": { "work": "Work", "sleep": "Sleep", "family": "Family", "health": "Health", "social": "Social", "money": "Money" },
+  "checkIn": {
+    "title": "Today's check-in",
+    "question": "How are you feeling today?",
+    "tags": "What's affecting it? (optional)",
+    "note": "Note (optional)",
+    "notePlaceholder": "Anything you want to remember about today",
+    "save": "Save check-in",
+    "update": "Save changes",
+    "done": "You're feeling {{mood}} today",
+    "edit": "Change"
+  },
+  "lowMood": {
+    "title": "Sorry today is hard",
+    "text": "Talking to someone can help. Confidential support is free and available any time.",
+    "cta": "See support options"
+  },
+  "stats": {
+    "checkIns": "Check-ins",
+    "last7": "Last 7 days",
+    "average": "Average mood",
+    "topTags": "Most common: {{tags}}"
+  },
+  "trend": { "title": "Your mood, last 14 days", "text": "Days without a check-in leave a gap.", "none": "No check-in" },
+  "history": { "title": "Recent check-ins", "delete": "Delete check-in" },
+  "guides": { "title": "Self-help guides", "text": "Short reads reviewed by the wellness team." },
+  "support": { "title": "Confidential support" },
+  "modes": { "video": "Video call", "phone": "Phone call", "in_person": "In person" },
+  "request": {
+    "title": "Request a counseling session",
+    "text": "A counselor will contact you to confirm the time. Your request is confidential and is not shared with your manager.",
+    "date": "Preferred date",
+    "dateError": "Pick today or a later day",
+    "mode": "How would you like to meet?",
+    "note": "Anything we should know? (optional)",
+    "notePlaceholder": "For example, best time to call",
+    "submit": "Send request",
+    "sent": "Request sent. A counselor will contact you.",
+    "mine": "My requests",
+    "none": "You have no session requests.",
+    "cancel": "Cancel request",
+    "status": { "requested": "Requested", "confirmed": "Confirmed" }
+  }
 }

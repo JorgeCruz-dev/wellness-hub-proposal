@@ -1,10 +1,70 @@
 {
   "title": "Educación financiera",
   "description": "Cursos, herramientas y metas para cuidar tu dinero.",
-  "planned": [
-    "Cursos y lecciones",
-    "Calculadora de presupuesto",
-    "Metas de ahorro",
-    "Cuestionario"
-  ]
+  "tabs": { "lessons": "Lecciones", "budget": "Presupuesto", "goals": "Metas de ahorro" },
+  "topics": { "basics": "Bases", "saving": "Ahorro", "debt": "Deudas", "benefits": "Prestaciones", "investing": "Inversión" },
+  "lessons": {
+    "progress": "{{done}} de {{total}} lecciones completadas",
+    "progressLabel": "Lecciones completadas",
+    "continue": "Seguir aprendiendo",
+    "done": "Completada · {{score}}%",
+    "minutes_one": "{{count}} min de lectura",
+    "minutes_other": "{{count}} min de lectura",
+    "disclaimer": "Educación financiera general con ejemplos ficticios, no es asesoría financiera personal."
+  },
+  "lesson": {
+    "back": "Todas las lecciones",
+    "quiz": "Revisa lo que aprendiste",
+    "check": "Revisar respuestas",
+    "correct": "Correcta",
+    "incorrect": "Incorrecta",
+    "result": "{{correct}} de {{total}} correctas",
+    "retry": "Intentar de nuevo",
+    "next": "Siguiente lección"
+  },
+  "kinds": { "needs": "Necesidades", "wants": "Gustos", "savings": "Ahorro y deudas" },
+  "budget": {
+    "title": "Presupuesto mensual",
+    "text": "Planea tu ingreso neto antes de que empiece el mes. Las cantidades están en pesos mexicanos.",
+    "income": "Ingreso neto mensual",
+    "columns": { "name": "Concepto", "kind": "Tipo", "amount": "Monto" },
+    "add": "Agregar concepto",
+    "remove": "Quitar concepto",
+    "save": "Guardar presupuesto",
+    "saved": "Presupuesto guardado",
+    "summary": "Resumen",
+    "planned": "Planeado",
+    "left": "Por asignar",
+    "over": "Te pasas de tu ingreso por",
+    "rule": "Revisión 50/30/20",
+    "ruleText": "La línea marca la guía para cada tipo.",
+    "target": "guía {{value}}",
+    "hint": {
+      "needs": { "ok": "Dentro de la guía.", "off": "Arriba de la guía. Es común en ciudades grandes; intenta proteger tu ahorro." },
+      "wants": { "ok": "Dentro de la guía.", "off": "Arriba de la guía. Es la parte más fácil de ajustar." },
+      "savings": { "ok": "Excelente, ahorras al menos 20%.", "off": "Menos de 20%. Incluso un pequeño aumento cada mes ayuda." }
+    }
+  },
+  "goals": {
+    "new": "Nueva meta",
+    "newTitle": "Nueva meta de ahorro",
+    "editTitle": "Editar meta",
+    "name": "Nombre",
+    "date": "Fecha objetivo",
+    "target": "Monto objetivo",
+    "saved": "Ahorrado hasta ahora",
+    "required": "Obligatorio",
+    "positive": "Escribe un monto positivo",
+    "create": "Crear meta",
+    "update": "Guardar cambios",
+    "cancel": "Cancelar",
+    "edit": "Editar meta",
+    "delete": "Eliminar meta",
+    "by": "Para {{date}}",
+    "monthly": "Ahorra {{amount}} al mes para llegar a tiempo",
+    "reached": "¡Meta alcanzada!",
+    "addMoney": "Agregar dinero",
+    "add": "Agregar",
+    "empty": "Aún no tienes metas de ahorro"
+  }
 }

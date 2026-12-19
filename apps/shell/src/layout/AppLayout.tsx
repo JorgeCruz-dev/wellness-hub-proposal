@@ -2,13 +2,12 @@ import { useState } from 'react';
 import { NavLink, Outlet } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { useQueryClient } from '@tanstack/react-query';
-import { Heart, Home, Moon, RotateCcw, ShieldCheck, Sun } from 'lucide-react';
-import { Locale, Role } from '@wellness/contracts';
+import { Heart, Home, RotateCcw, ShieldCheck } from 'lucide-react';
 import { resetDemoData } from '@wellness/mocks/store';
 import { cx } from '@wellness/ui';
 import { useSession } from '../session/SessionContext';
-import { useProfile } from '../session/useProfile';
 import { sections } from '../sections';
+import { LanguageToggle, ThemeToggle, UserMenu } from './HeaderControls';
 
 const navClass = ({ isActive }: { isActive: boolean }) =>
   cx(
@@ -19,7 +18,6 @@ const navClass = ({ isActive }: { isActive: boolean }) =>
 export function AppLayout() {
   const { t } = useTranslation();
   const session = useSession();
-  const profile = useProfile();
   const queryClient = useQueryClient();
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -49,55 +47,9 @@ export function AppLayout() {
           </NavLink>
 
           <div className="flex flex-wrap items-center gap-3 text-sm">
-            <label className="flex items-center gap-2">
-              <span className="text-white/70">{t('controls.role')}</span>
-              <select
-                value={session.role}
-                onChange={(event) => session.setRole(Role.parse(event.target.value))}
-                className="rounded-full border border-white/30 bg-brand-navy px-3 py-1.5 text-white"
-              >
-                {Role.options.map((role) => (
-                  <option key={role} value={role}>
-                    {t(`controls.roles.${role}`)}
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            <div role="group" aria-label={t('controls.language')} className="flex rounded-full border border-white/30 p-0.5">
-              {Locale.options.map((locale) => (
-                <button
-                  key={locale}
-                  type="button"
-                  aria-pressed={session.locale === locale}
-                  onClick={() => session.setLocale(locale)}
-                  className={cx(
-                    'rounded-full px-3 py-1 text-xs font-medium uppercase',
-                    session.locale === locale ? 'bg-white text-brand-navy' : 'text-white/80 hover:text-white',
-                  )}
-                >
-                  {locale}
-                </button>
-              ))}
-            </div>
-
-            <button
-              type="button"
-              onClick={session.toggleTheme}
-              aria-label={t('controls.theme')}
-              title={t('controls.theme')}
-              className="grid size-9 place-items-center rounded-full border border-white/30 hover:bg-white/10"
-            >
-              {session.theme === 'dark' ? <Sun className="size-4" aria-hidden /> : <Moon className="size-4" aria-hidden />}
-            </button>
-
-            {profile.data && (
-              <span className="flex items-center gap-2" title={`${profile.data.displayName}, ${profile.data.jobTitle}`}>
-                <span className="grid size-9 place-items-center rounded-full bg-brand-turquoise font-medium text-brand-ink">
-                  {profile.data.avatarInitials}
-                </span>
-              </span>
-            )}
+            <LanguageToggle />
+            <ThemeToggle />
+            <UserMenu />
           </div>
         </div>
 
