@@ -31,7 +31,7 @@ export function DemoIdpPage() {
     enabled: isMockSso,
   });
 
-  const acs = useMutation({
+  const acs = useMutation({ meta: { success: 'snackbar.auth.signedIn' },
     mutationFn: (accountId: string) => api.post('/api/auth/saml/acs', AuthSession, { accountId }),
     onSuccess: (auth) => {
       session.signIn(auth);

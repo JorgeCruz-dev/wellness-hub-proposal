@@ -4,7 +4,7 @@ import { useSearchParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { Pencil, Trash2 } from 'lucide-react';
 import { ActivityType, Intensity, type Locale, type Workout, type WorkoutInput } from '@wellness/contracts';
-import { Badge, Button, Card, EmptyState, ErrorState, Input, LoadingState, Select, formatDay, isoDay } from '@wellness/ui';
+import { Badge, Button, Card, EmptyState, ErrorState, Input, LoadingState, Select, formatDay, isoDay, snackbar } from '@wellness/ui';
 import { useDeleteWorkout, useSaveWorkout, useWorkouts } from '../api';
 import { ACTIVITY_ICON } from '../activity';
 
@@ -62,7 +62,7 @@ export function LogPage() {
     <div className="grid gap-6 lg:grid-cols-5">
       <Card className="h-fit p-6 lg:col-span-2">
         <h2 className="text-lg font-medium text-ink-strong">{editing ? t('log.editTitle') : t('log.addTitle')}</h2>
-        <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-5 space-y-4">
+        <form onSubmit={handleSubmit(onSubmit, () => snackbar.show({ tone: 'warning', message: t('common:snackbar.invalid') }))} noValidate className="mt-5 space-y-4">
           <Input
             type="date"
             label={t('log.date')}

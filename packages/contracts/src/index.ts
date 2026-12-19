@@ -6,3 +6,5 @@ export * from './permissions';
 export * from './nutrition';
 export * from './exercise';
 export * from './meditation';
+export * from './mental-health';
+export * from './finance';

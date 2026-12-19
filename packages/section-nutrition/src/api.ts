@@ -37,7 +37,7 @@ const useInvalidateNutrition = () => {
 /** POST /api/consultations: same endpoint and body as capnutrition-bff. */
 export const useCreateConsultation = () => {
   const invalidate = useInvalidateNutrition();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.nutrition.consultationSaved' },
     mutationFn: (input: ConsultationInput) => api.post('/api/consultations', Consultation, input),
     onSuccess: invalidate,
   });
@@ -46,7 +46,7 @@ export const useCreateConsultation = () => {
 /** PUT /api/consultations/{id}: same endpoint and body as capnutrition-bff. */
 export const useUpdateConsultation = () => {
   const invalidate = useInvalidateNutrition();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.nutrition.consultationUpdated' },
     mutationFn: ({ id, input }: { id: number; input: ConsultationInput }) =>
       api.put(`/api/consultations/${id}`, Consultation, input),
     onSuccess: invalidate,
@@ -55,7 +55,7 @@ export const useUpdateConsultation = () => {
 
 export const useBookAppointment = () => {
   const invalidate = useInvalidateNutrition();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.nutrition.appointmentBooked' },
     mutationFn: (input: AppointmentInput) => api.post('/api/nutrition/appointments', Appointment, input),
     onSuccess: invalidate,
   });
@@ -63,7 +63,7 @@ export const useBookAppointment = () => {
 
 export const useCancelAppointment = () => {
   const invalidate = useInvalidateNutrition();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.nutrition.appointmentCancelled' },
     mutationFn: (id: string) => api.delete(`/api/nutrition/appointments/${id}`),
     onSuccess: invalidate,
   });

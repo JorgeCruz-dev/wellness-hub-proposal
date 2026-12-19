@@ -1,0 +1,40 @@
+{
+  "moods": [
+    { "daysAgo": 13, "mood": 3, "tags": ["work"] },
+    { "daysAgo": 12, "mood": 4, "tags": ["social"] },
+    { "daysAgo": 10, "mood": 2, "tags": ["sleep", "work"] },
+    { "daysAgo": 9, "mood": 3, "tags": ["sleep"] },
+    { "daysAgo": 8, "mood": 4, "tags": ["family"] },
+    { "daysAgo": 6, "mood": 4, "tags": ["health"] },
+    { "daysAgo": 5, "mood": 3, "tags": ["work"] },
+    { "daysAgo": 3, "mood": 2, "tags": ["work", "sleep"] },
+    { "daysAgo": 2, "mood": 3, "tags": ["work"] },
+    { "daysAgo": 1, "mood": 4, "tags": ["social", "family"] }
+  ],
+  "support": [
+    {
+      "id": "s-emergency", "kind": "emergency", "phone": "911",
+      "name": { "en": "Emergency services", "es": "Servicios de emergencia" },
+      "description": { "en": "If you or someone else is in immediate danger, call now.", "es": "Si tú u otra persona están en peligro inmediato, llama ahora." },
+      "hours": { "en": "24 hours", "es": "24 horas" }
+    },
+    {
+      "id": "s-eap", "kind": "eap", "phone": "800 000 0000",
+      "name": { "en": "Employee Assistance Program (example)", "es": "Programa de Asistencia al Empleado (ejemplo)" },
+      "description": { "en": "Free, confidential phone support with a psychologist for you and your family. Placeholder number for the demo.", "es": "Apoyo telefónico gratuito y confidencial con un psicólogo para ti y tu familia. Número de ejemplo para la demo." },
+      "hours": { "en": "24 hours, every day", "es": "24 horas, todos los días" }
+    },
+    {
+      "id": "s-counseling", "kind": "counseling",
+      "name": { "en": "Counseling sessions", "es": "Sesiones de orientación psicológica" },
+      "description": { "en": "Up to 6 free sessions a year with a licensed counselor, by video, phone or in person. Request one below.", "es": "Hasta 6 sesiones gratuitas al año con un psicólogo certificado, por video, teléfono o en persona. Solicita una abajo." },
+      "hours": { "en": "Mon to Fri, 8:00 to 20:00", "es": "Lun a vie, 8:00 a 20:00" }
+    },
+    {
+      "id": "s-peer", "kind": "peer",
+      "name": { "en": "Wellbeing champions", "es": "Embajadores de bienestar" },
+      "description": { "en": "Colleagues trained to listen and point you to the right help. No judgment, no reports.", "es": "Compañeros capacitados para escucharte y orientarte hacia la ayuda adecuada. Sin juicios ni reportes." },
+      "hours": { "en": "Office hours", "es": "Horario de oficina" }
+    }
+  ]
+}

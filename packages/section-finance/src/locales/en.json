@@ -1,10 +1,70 @@
 {
   "title": "Financial education",
   "description": "Courses, tools and goals to take care of your money.",
-  "planned": [
-    "Courses and lessons",
-    "Budget calculator",
-    "Savings goals",
-    "Quiz"
-  ]
+  "tabs": { "lessons": "Lessons", "budget": "Budget", "goals": "Savings goals" },
+  "topics": { "basics": "Basics", "saving": "Saving", "debt": "Debt", "benefits": "Benefits", "investing": "Investing" },
+  "lessons": {
+    "progress": "{{done}} of {{total}} lessons completed",
+    "progressLabel": "Lessons completed",
+    "continue": "Continue learning",
+    "done": "Done · {{score}}%",
+    "minutes_one": "{{count}} min read",
+    "minutes_other": "{{count}} min read",
+    "disclaimer": "General financial education with fictional examples, not personal financial advice."
+  },
+  "lesson": {
+    "back": "All lessons",
+    "quiz": "Check what you learned",
+    "check": "Check answers",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "result": "{{correct}} of {{total}} correct",
+    "retry": "Try again",
+    "next": "Next lesson"
+  },
+  "kinds": { "needs": "Needs", "wants": "Wants", "savings": "Savings and debt" },
+  "budget": {
+    "title": "Monthly budget",
+    "text": "Plan your take-home pay before the month starts. Amounts are in Mexican pesos.",
+    "income": "Monthly take-home pay",
+    "columns": { "name": "Item", "kind": "Type", "amount": "Amount" },
+    "add": "Add item",
+    "remove": "Remove item",
+    "save": "Save budget",
+    "saved": "Budget saved",
+    "summary": "Summary",
+    "planned": "Planned",
+    "left": "Left to assign",
+    "over": "Over your income by",
+    "rule": "50/30/20 check",
+    "ruleText": "The line marks the guideline for each type.",
+    "target": "guide {{value}}",
+    "hint": {
+      "needs": { "ok": "Within the guideline.", "off": "Above the guideline. Common in big cities; try to protect your savings." },
+      "wants": { "ok": "Within the guideline.", "off": "Above the guideline. This is the easiest part to adjust." },
+      "savings": { "ok": "Great, you're saving at least 20%.", "off": "Below 20%. Even a small increase each month helps." }
+    }
+  },
+  "goals": {
+    "new": "New goal",
+    "newTitle": "New savings goal",
+    "editTitle": "Edit goal",
+    "name": "Name",
+    "date": "Target date",
+    "target": "Target amount",
+    "saved": "Saved so far",
+    "required": "Required",
+    "positive": "Enter a positive amount",
+    "create": "Create goal",
+    "update": "Save changes",
+    "cancel": "Cancel",
+    "edit": "Edit goal",
+    "delete": "Delete goal",
+    "by": "By {{date}}",
+    "monthly": "Save {{amount}} a month to get there on time",
+    "reached": "Goal reached!",
+    "addMoney": "Add money",
+    "add": "Add",
+    "empty": "No savings goals yet"
+  }
 }

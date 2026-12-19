@@ -11,5 +11,5 @@ export const FinanceSection: SectionDefinition = {
   accent: 'var(--color-section-finance)',
   namespace: 'finance',
   translations: { en, es },
-  Page: lazy(() => import('./FinancePage')),
+  Page: lazy(() => import('./FinanceSection')),
 };

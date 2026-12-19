@@ -17,7 +17,7 @@ export const useMeditationStats = (locale: Locale) =>
 
 export const useCompleteSession = () => {
   const client = useQueryClient();
-  return useMutation({
+  return useMutation({ meta: { success: 'snackbar.meditation.sessionSaved' },
     mutationFn: (input: CompletionInput) => api.post('/api/meditation/completions', Completion, input),
     onSuccess: () => client.invalidateQueries({ queryKey: ['meditation', 'me'] }),
   });

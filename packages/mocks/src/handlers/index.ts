@@ -4,6 +4,8 @@ import { contentHandlers } from './content';
 import { nutritionHandlers } from './nutrition';
 import { exerciseHandlers } from './exercise';
 import { meditationHandlers } from './meditation';
+import { mentalHealthHandlers } from './mental-health';
+import { financeHandlers } from './finance';
 
 /** Every mocked endpoint. Section packages add theirs here as they are built. */
 export const handlers = [
@@ -13,4 +15,6 @@ export const handlers = [
   ...nutritionHandlers,
   ...exerciseHandlers,
   ...meditationHandlers,
+  ...mentalHealthHandlers,
+  ...financeHandlers,
 ];

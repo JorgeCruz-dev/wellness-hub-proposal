@@ -193,5 +193,47 @@
     "cancel": "Back",
     "failed": "Sign-in failed. Try again.",
     "footer": "Fictional accounts. No real credentials are used or stored."
+  },
+  "snackbar": {
+    "saved": "Saved",
+    "error": "Something went wrong. Please try again.",
+    "invalid": "Check the highlighted fields and try again.",
+    "close": "Close message",
+    "auth": {
+      "signedIn": "You're signed in"
+    },
+    "mental": {
+      "checkInSaved": "Check-in saved",
+      "checkInDeleted": "Check-in deleted",
+      "requestSent": "Request sent. A counselor will contact you.",
+      "requestCancelled": "Request cancelled"
+    },
+    "finance": {
+      "quizSaved": "Quiz result saved",
+      "budgetSaved": "Budget saved",
+      "goalSaved": "Savings goal saved",
+      "goalDeleted": "Savings goal deleted"
+    },
+    "nutrition": {
+      "consultationSaved": "Consultation saved",
+      "consultationUpdated": "Consultation updated",
+      "appointmentBooked": "Appointment booked",
+      "appointmentCancelled": "Appointment cancelled"
+    },
+    "content": {
+      "statusChanged": "Content status updated",
+      "created": "Content created",
+      "deleted": "Content deleted"
+    },
+    "exercise": {
+      "workoutSaved": "Workout saved",
+      "workoutDeleted": "Workout deleted",
+      "planStarted": "Plan started",
+      "planLeft": "You left the plan",
+      "goalSaved": "Weekly goal updated"
+    },
+    "meditation": {
+      "sessionSaved": "Session saved to your streak"
+    }
   }
 }

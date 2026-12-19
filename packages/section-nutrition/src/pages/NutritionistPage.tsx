@@ -3,7 +3,7 @@ import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { CalendarDays, ChevronDown, Stethoscope } from 'lucide-react';
 import type { AppointmentWithConsultation, ConsultationInput, Locale } from '@wellness/contracts';
-import { Button, Card, EmptyState, ErrorState, LoadingState, cx } from '@wellness/ui';
+import { Button, Card, EmptyState, ErrorState, LoadingState, cx, snackbar } from '@wellness/ui';
 import { useNutritionistAppointments, useUpdateConsultation } from '../api';
 import { BMI_KEY, BmiBadge } from '../components/BmiBadge';
 import { ConsultationFields } from '../components/ConsultationFields';
@@ -64,7 +64,7 @@ function PatientRow({ row }: { row: AppointmentWithConsultation }) {
           <ChevronDown className={cx('size-5 text-ink-muted transition-transform', open && 'rotate-180')} aria-hidden />
         </button>
         {open && (
-          <form onSubmit={handleSubmit(onSubmit)} noValidate className="space-y-5 border-t border-line bg-surface-subtle p-5">
+          <form onSubmit={handleSubmit(onSubmit, () => snackbar.show({ tone: 'warning', message: t('common:snackbar.invalid') }))} noValidate className="space-y-5 border-t border-line bg-surface-subtle p-5">
             <ConsultationFields register={register} errors={formState.errors} idPrefix={`patient-${consultation.id}`} />
             <div className="flex items-center justify-end gap-4">
               {saved && (

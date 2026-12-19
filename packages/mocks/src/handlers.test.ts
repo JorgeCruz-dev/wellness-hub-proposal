@@ -28,7 +28,7 @@ describe('mock API', () => {
     const response = await call('/api/content?section=mental-health', { lang: 'es' });
     const body = await response.json();
     expect(response.status).toBe(200);
-    expect(body.items).toHaveLength(1);
+    expect(body.items).toHaveLength(3);
     expect(body.items[0].title).toBe('Cómo reconocer las señales del agotamiento');
   });
 

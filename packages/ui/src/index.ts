@@ -11,3 +11,4 @@ export * from './permissions';
 export * from './dates';
 export * from './WeekBars';
 export * from './StatTile';
+export * from './Snackbar';

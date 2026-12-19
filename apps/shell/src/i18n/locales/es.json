@@ -193,5 +193,47 @@
     "cancel": "Regresar",
     "failed": "No se pudo iniciar sesión. Inténtalo de nuevo.",
     "footer": "Cuentas ficticias. No se usan ni se guardan credenciales reales."
+  },
+  "snackbar": {
+    "saved": "Guardado",
+    "error": "Algo salió mal. Inténtalo de nuevo.",
+    "invalid": "Revisa los campos marcados e inténtalo de nuevo.",
+    "close": "Cerrar mensaje",
+    "auth": {
+      "signedIn": "Sesión iniciada"
+    },
+    "mental": {
+      "checkInSaved": "Registro guardado",
+      "checkInDeleted": "Registro eliminado",
+      "requestSent": "Solicitud enviada. Un consejero te contactará.",
+      "requestCancelled": "Solicitud cancelada"
+    },
+    "finance": {
+      "quizSaved": "Resultado del cuestionario guardado",
+      "budgetSaved": "Presupuesto guardado",
+      "goalSaved": "Meta de ahorro guardada",
+      "goalDeleted": "Meta de ahorro eliminada"
+    },
+    "nutrition": {
+      "consultationSaved": "Consulta guardada",
+      "consultationUpdated": "Consulta actualizada",
+      "appointmentBooked": "Cita agendada",
+      "appointmentCancelled": "Cita cancelada"
+    },
+    "content": {
+      "statusChanged": "Estado del contenido actualizado",
+      "created": "Contenido creado",
+      "deleted": "Contenido eliminado"
+    },
+    "exercise": {
+      "workoutSaved": "Entrenamiento guardado",
+      "workoutDeleted": "Entrenamiento eliminado",
+      "planStarted": "Plan iniciado",
+      "planLeft": "Saliste del plan",
+      "goalSaved": "Meta semanal actualizada"
+    },
+    "meditation": {
+      "sessionSaved": "Sesión guardada en tu racha"
+    }
   }
 }
