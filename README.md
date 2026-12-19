@@ -25,11 +25,34 @@ Other commands:
 | `pnpm typecheck` | TypeScript check of every package |
 | `pnpm test` | Unit tests (Vitest), including the mock API |
 
+## Online demo (GitHub Pages)
+
+Every push to `main` runs `.github/workflows/deploy-pages.yml`: it type-checks, tests, builds with the repository
+name as base path, and publishes `apps/shell/dist` to GitHub Pages. The mock API runs in the visitor's browser, so
+the online demo behaves exactly like the local one. One-time setup: **Settings → Pages → Build and deployment →
+Source: GitHub Actions**.
+
+Note: a GitHub Pages site is public to anyone with the link, even when the repository is private (unless the
+repository belongs to a GitHub Enterprise Cloud organization that restricts Pages access).
+
+## Demo walkthrough
+
+1. **Landing page** (`/`, or `/welcome` any time): what the program offers, the five areas, how it works.
+2. **Sign in** with *Sign in with your corporate account*. In the demo this opens a simulated identity provider page:
+   pick **Ana Torres** (Employee) or **Luis Ramírez** (Admin). *Show what is sent to the app* displays the SAML
+   attributes and how the directory group becomes the app role. Opening any page while signed out asks you to sign in
+   and then brings you back to that page.
+3. **Avatar menu** (top right): who is signed in, the role, and **Sign out**. To switch roles, sign out and sign in
+   with the other account. Admins also see **Content review**.
+
 ## Demo controls (header and footer)
 
-- **View as:** switch between the two demo accounts, *Employee* (user) and *Admin*. Admins also see **Content review**.
 - **EN / ES:** language switch. English is the default; the choice is remembered.
 - **Moon / sun:** light and dark mode.
+- **Physical exercise:** weekly goal (editable), last-7-days chart, current plan with the next session, a plan
+  catalog by level, and a workout log you can add to, edit and delete from.
+- **Meditation:** guided sessions by goal, a player with a breathing circle and guidance, and your streak.
+  The player's *Demo: 10× speed* box finishes a session quickly during a presentation.
 - **Nutrition:** as Employee, start a consultation, book a session and see your plan. As Admin, the *Nutritionist view* tab lists every booked consultation and lets you edit it.
 - **Reset demo data** (footer): clears everything you changed and reloads the seed data. Use it before each demo.
 
@@ -55,7 +78,7 @@ Screens call real URLs (`/api/...`). In the browser, [MSW](https://mswjs.io/) in
 
 | Endpoint | Who | Notes |
 | --- | --- | --- |
-| `GET /api/me` | everyone | Demo profile for the current role |
+| `GET /api/me` | signed in | The signed-in user; `401` without a session |
 | `GET /api/dashboard/summary` | everyone | Personal wellness score, streak, progress per area, suggestions |
 | `GET /api/content?section=` | everyone | Published content only, in the `Accept-Language` language |
 | `GET/POST /api/admin/content` | admin | Paged list (filter `status`, `section`) / create a draft |
@@ -75,10 +98,49 @@ replace the mock without client changes:
 | `POST /api/nutrition/appointments`, `DELETE .../{id}` | employee | New: book or cancel a nutritionist session |
 | `GET /api/nutrition/appointments` | admin | New: nutritionist view, appointments with their consultation |
 
+Physical exercise and Meditation (all for the signed-in employee, personal data only):
+
+| Endpoint | Notes |
+| --- | --- |
+| `GET /api/exercise/me` | Weekly goal and minutes, workouts and streak, last 7 days, current plan progress |
+| `PUT /api/exercise/goal` | Change the weekly goal (`goalMinutes`, 30 to 1500) |
+| `GET /api/exercise/plans` | Plan catalog, in the request language |
+| `POST /api/exercise/enrollment`, `DELETE /api/exercise/enrollment` | Start or switch plan / leave the plan |
+| `GET/POST /api/exercise/workouts`, `PUT/DELETE .../{id}` | Workout log CRUD (5 to 300 minutes, no future dates) |
+| `GET /api/meditation/sessions?category=`, `GET .../{id}` | Session catalog / one session with its breathing rhythm |
+| `GET /api/meditation/me` | Streak, total minutes, last 7 days, recent sessions |
+| `POST /api/meditation/completions` | Record a finished session (`sessionId`, `minutes`) |
+
 Endpoints marked "New" do not exist in the BFF yet: they are the backend backlog for nutrition.
 
-The client sends `Accept-Language` and `X-Demo-Role` on every request. Users get `403` on admin endpoints.
+The client sends `Accept-Language` on every request, and `X-Demo-Role` while signed in (read only by the mocks). Users get `403` on admin endpoints.
 New resources follow the same pattern with `crudHandlers()` in `packages/mocks/src/crud.ts`.
+
+### Sign-in: corporate single sign-on (SAML 2.0)
+
+The app has no username or password form. The intended production flow:
+
+1. *Sign in with your corporate account* sends the browser to the Spring Boot BFF:
+   `GET {VITE_API_BASE_URL}/saml2/authenticate/corporate` (Spring Security SAML2; the registration id is
+   `VITE_SAML_REGISTRATION_ID`, default `corporate`). The page the user wanted travels as `RelayState`.
+2. The BFF redirects to the company's identity provider (for example Microsoft Entra ID or ADFS), where the employee
+   signs in with their Windows credentials, often without typing anything if already signed in at work.
+3. The identity provider posts a signed assertion to the BFF (`/login/saml2/sso/corporate`). The BFF maps its
+   attributes (NameID/email, display name, department, title, groups) to a profile, maps the group
+   `WBH-ContentAdmins` to the admin role and `WBH-Employees` to the user role, starts a session in an HTTP-only
+   cookie, and redirects back to the app.
+4. The app reads the user from `GET /api/me` (the client sends cookies with `credentials: 'include'`). Sign out
+   calls the BFF's `/logout`, which also ends the identity provider session (single logout).
+
+In mock mode, steps 1 to 3 are replaced by `/login/sso`, a neutral page that lists fictional accounts, and
+`POST /api/auth/saml/acs`. The code is in `apps/shell/src/auth/sso.ts` and `apps/shell/src/session/`.
+The group-to-role mapping is `ROLE_GROUPS` in `packages/contracts/src/session.ts`.
+
+| Mock endpoint | Stands in for |
+| --- | --- |
+| `GET /api/auth/demo-idp/accounts` | The identity provider's directory (demo accounts and their SAML attributes) |
+| `POST /api/auth/saml/acs` | The BFF assertion consumer service; returns the session profile |
+| `POST /api/auth/logout` | The BFF logout and single logout |
 
 ### Switching to a real backend later
 

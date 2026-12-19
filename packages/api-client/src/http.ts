@@ -10,8 +10,8 @@ import { ApiProblem, type Locale, type Role } from '@wellness/contracts';
 export type ClientContext = {
   /** Current UI language, sent as Accept-Language so the API returns text in that language. */
   locale: () => Locale;
-  /** Demo session. A real backend will read a bearer token instead. */
-  role: () => Role;
+  /** Demo session role, read only by the mocks. Null when signed out. The real BFF uses its session cookie. */
+  role: () => Role | null;
   token: () => string | null;
 };
 
@@ -49,8 +49,9 @@ async function request<S extends z.ZodTypeAny>(
   const headers: Record<string, string> = {
     Accept: 'application/json',
     'Accept-Language': context.locale(),
-    'X-Demo-Role': context.role(),
   };
+  const role = context.role();
+  if (role) headers['X-Demo-Role'] = role;
   const token = context.token();
   if (token) headers.Authorization = `Bearer ${token}`;
   if (body !== undefined) headers['Content-Type'] = 'application/json';
@@ -59,6 +60,8 @@ async function request<S extends z.ZodTypeAny>(
     method,
     headers,
     body: body === undefined ? undefined : JSON.stringify(body),
+    // Sends the BFF session cookie set after SAML sign-in.
+    credentials: 'include',
   });
 
   if (!response.ok) {
@@ -75,7 +78,7 @@ async function request<S extends z.ZodTypeAny>(
 
 export const api = {
   get: <S extends z.ZodTypeAny>(path: string, schema: S) => request('GET', path, schema),
-  post: <S extends z.ZodTypeAny>(path: string, schema: S, body: unknown) => request('POST', path, schema, body),
+  post: <S extends z.ZodTypeAny>(path: string, schema: S | null, body: unknown) => request('POST', path, schema, body),
   put: <S extends z.ZodTypeAny>(path: string, schema: S, body: unknown) => request('PUT', path, schema, body),
   delete: (path: string) => request('DELETE', path, null),
 };

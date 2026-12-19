@@ -1,9 +1,37 @@
 {
   "title": "Meditación",
-  "description": "Sesiones guiadas breves para enfocarte, descansar y recargar energía.",
-  "planned": [
-    "Catálogo de sesiones por duración y objetivo",
-    "Reproductor con temporizador",
-    "Seguimiento de rachas"
-  ]
+  "description": "Sesiones guiadas cortas para enfocarte, descansar y reiniciar.",
+  "stats": {
+    "streak": "Racha de atención plena",
+    "streakHint": "Días seguidos con una sesión",
+    "days_one": "{{count}} día",
+    "days_other": "{{count}} días",
+    "total": "Tiempo practicado",
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "sessions_one": "{{count}} sesión completada",
+    "sessions_other": "{{count}} sesiones completadas",
+    "week": "Minutos, últimos 7 días",
+    "recent": "Sesiones recientes"
+  },
+  "catalog": { "title": "Sesiones guiadas", "filter": "Filtrar por objetivo", "all": "Todas", "start": "Empezar", "empty": "Aún no hay sesiones para este objetivo" },
+  "categories": { "focus": "Enfoque", "stress": "Manejo del estrés", "sleep": "Sueño", "breathing": "Respiración" },
+  "player": {
+    "back": "Todas las sesiones",
+    "ready": "Listo",
+    "remaining": "Tiempo restante",
+    "intro": "Inhala {{inhale}} s, sostén {{hold}} s y exhala {{exhale}} s. Presiona Empezar cuando estés listo.",
+    "phase": { "inhale": "Inhala", "hold": "Sostén", "exhale": "Exhala" },
+    "start": "Empezar",
+    "pause": "Pausar",
+    "resume": "Continuar",
+    "end": "Terminar sesión",
+    "again": "Repetir",
+    "more": "Más sesiones",
+    "doneTitle": "Sesión completada",
+    "saving": "Guardando…",
+    "streak_one": "Racha de {{count}} día",
+    "streak_other": "Racha de {{count}} días",
+    "fast": "Demo: velocidad 10×"
+  }
 }

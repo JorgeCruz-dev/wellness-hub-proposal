@@ -13,7 +13,10 @@
   "controls": {
     "language": "Language",
     "role": "View as",
-    "roles": { "user": "Employee", "admin": "Admin" },
+    "roles": {
+      "user": "Employee",
+      "admin": "Admin"
+    },
     "theme": "Toggle dark mode",
     "reset": "Reset demo data",
     "resetDone": "Demo data was reset"
@@ -36,14 +39,24 @@
     "description": "Review content from every area before employees see it. Only published items are visible to employees.",
     "filter": "Status",
     "all": "All",
-    "columns": { "title": "Title", "area": "Area", "type": "Type", "status": "Status", "actions": "Actions" },
+    "columns": {
+      "title": "Title",
+      "area": "Area",
+      "type": "Type",
+      "status": "Status",
+      "actions": "Actions"
+    },
     "submit": "Send to review",
     "approve": "Publish",
     "unpublish": "Unpublish",
     "delete": "Delete",
     "empty": "No content with this status"
   },
-  "status": { "draft": "Draft", "in_review": "In review", "published": "Published" },
+  "status": {
+    "draft": "Draft",
+    "in_review": "In review",
+    "published": "Published"
+  },
   "contentType": {
     "resource": "Resource",
     "lesson": "Lesson",
@@ -63,8 +76,122 @@
   },
   "errors": {
     "forbiddenTitle": "This page is for admins",
-    "forbiddenText": "Switch the view to Admin in the header to see it.",
+    "forbiddenText": "Sign in with an admin account to see it.",
     "notFoundTitle": "Page not found",
     "backHome": "Back to home"
+  },
+  "landing": {
+    "eyebrow": "Employee wellbeing program",
+    "title": "Your wellbeing, in one place",
+    "subtitle": "Mental health, exercise, nutrition, meditation and money skills, together in one personal space for every employee.",
+    "signIn": "Sign in",
+    "openApp": "Open the app",
+    "explore": "See what's inside",
+    "ssoNote": "Sign in with your corporate Windows account. No new password to remember.",
+    "preview": {
+      "greeting": "Hi Ana",
+      "streak": "5 day streak",
+      "score": "Wellness score",
+      "scoreHint": "Based on your activity this week"
+    },
+    "areasTitle": "Five areas, one ecosystem",
+    "areasText": "Each area has its own tools and content, and they all feed the same personal dashboard.",
+    "features": {
+      "mental-health": [
+        "Mood check-ins",
+        "Self-help guides",
+        "Confidential support contacts"
+      ],
+      "exercise": [
+        "Workout plans by level",
+        "Log your workouts",
+        "Weekly activity goal"
+      ],
+      "nutrition": [
+        "Nutrition consultation and BMI",
+        "Personal meal plan",
+        "Book a nutritionist"
+      ],
+      "meditation": [
+        "Guided sessions by goal",
+        "Timer with breathing guide",
+        "Mindful streaks"
+      ],
+      "finance": [
+        "Short money lessons",
+        "Budget and savings tools",
+        "Benefits explained"
+      ]
+    },
+    "howTitle": "How it works",
+    "steps": {
+      "signIn": {
+        "title": "Sign in with your corporate account",
+        "text": "Single sign-on with the Windows account you already use at work. Nothing new to set up."
+      },
+      "plan": {
+        "title": "Get your personal plan",
+        "text": "Answer a few questions in each area and get suggestions, plans and content made for you."
+      },
+      "progress": {
+        "title": "Track your progress",
+        "text": "See your score, streaks and weekly goals on one dashboard that only you can see."
+      }
+    },
+    "principlesTitle": "Designed around employees",
+    "principles": {
+      "private": {
+        "title": "Personal and private",
+        "text": "Your dashboard is yours. No rankings, no team leaderboards."
+      },
+      "reviewed": {
+        "title": "Reviewed content",
+        "text": "The wellness team reviews every article, plan and session before it is published."
+      },
+      "languages": {
+        "title": "English and Spanish",
+        "text": "Switch language at any time, on every page."
+      },
+      "accessible": {
+        "title": "Comfortable to use",
+        "text": "Keyboard friendly, readable contrast, and light or dark mode."
+      }
+    },
+    "closingTitle": "Ready to start?",
+    "closingText": "Sign in with your corporate account and set up your first plan in minutes."
+  },
+  "auth": {
+    "title": "Sign in to Wellbeing Hub",
+    "subtitle": "Use your corporate account, the same one you use to sign in to Windows and email.",
+    "points": {
+      "noPassword": "The app never sees your password. The company's sign-in page checks it.",
+      "sameAccount": "If you are already signed in at work, you may go straight through.",
+      "private": "Only your name, email, department and access groups are shared with the app."
+    },
+    "cardTitle": "Corporate single sign-on",
+    "cardText": "You will be sent to your company's sign-in page and brought back here.",
+    "ssoButton": "Sign in with your corporate account",
+    "help": "Trouble signing in? Contact the IT Service Desk.",
+    "demoNote": "Demo mode: corporate sign-in is simulated. The next screen lets you pick a fictional employee or admin account.",
+    "signedOut": "You have signed out.",
+    "signOut": "Sign out",
+    "signingOut": "Signing out…",
+    "signedInWith": "Signed in with your corporate account as {{role}}"
+  },
+  "idp": {
+    "banner": "Simulated identity provider for the demo",
+    "org": "Corporate directory",
+    "title": "Sign in",
+    "text": "In production this is your company's own sign-in page, where you type your Windows credentials. For the demo, pick an account.",
+    "pick": "Choose an account",
+    "showAssertion": "Show what is sent to the app (SAML attributes)",
+    "hideAssertion": "Hide SAML attributes",
+    "assertionHint": "Signed SAML assertion, attributes only:",
+    "mapping": "Group {{group}} → app role: {{role}}",
+    "continue": "Continue",
+    "signingIn": "Signing in…",
+    "cancel": "Back",
+    "failed": "Sign-in failed. Try again.",
+    "footer": "Fictional accounts. No real credentials are used or stored."
   }
 }

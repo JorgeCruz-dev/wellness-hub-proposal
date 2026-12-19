@@ -1,9 +1,37 @@
 {
   "title": "Meditation",
   "description": "Short guided sessions to focus, rest and reset.",
-  "planned": [
-    "Session catalog by length and goal",
-    "Player with timer",
-    "Streak tracker"
-  ]
+  "stats": {
+    "streak": "Mindful streak",
+    "streakHint": "Days in a row with a session",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "total": "Time practiced",
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "sessions_one": "{{count}} session completed",
+    "sessions_other": "{{count}} sessions completed",
+    "week": "Minutes, last 7 days",
+    "recent": "Recent sessions"
+  },
+  "catalog": { "title": "Guided sessions", "filter": "Filter by goal", "all": "All", "start": "Start", "empty": "No sessions for this goal yet" },
+  "categories": { "focus": "Focus", "stress": "Stress relief", "sleep": "Sleep", "breathing": "Breathing" },
+  "player": {
+    "back": "All sessions",
+    "ready": "Ready",
+    "remaining": "Time remaining",
+    "intro": "Breathe in for {{inhale}} s, hold for {{hold}} s and breathe out for {{exhale}} s. Press Start when you are ready.",
+    "phase": { "inhale": "Breathe in", "hold": "Hold", "exhale": "Breathe out" },
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "end": "End session",
+    "again": "Do it again",
+    "more": "More sessions",
+    "doneTitle": "Session complete",
+    "saving": "Saving…",
+    "streak_one": "{{count}} day mindful streak",
+    "streak_other": "{{count}} day mindful streak",
+    "fast": "Demo: 10× speed"
+  }
 }

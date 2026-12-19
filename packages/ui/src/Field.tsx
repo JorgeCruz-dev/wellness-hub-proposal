@@ -1,4 +1,4 @@
-import { forwardRef, useId, type InputHTMLAttributes, type TextareaHTMLAttributes } from 'react';
+import { forwardRef, useId, type InputHTMLAttributes, type SelectHTMLAttributes, type TextareaHTMLAttributes } from 'react';
 import { cx } from './cx';
 
 const control =
@@ -63,3 +63,25 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaHTMLAttributes<H
   },
 );
 Textarea.displayName = 'Textarea';
+
+export const Select = forwardRef<HTMLSelectElement, SelectHTMLAttributes<HTMLSelectElement> & FieldProps>(
+  ({ label, error, hint, id, className, children, ...props }, ref) => {
+    const generated = useId();
+    const fieldId = id ?? generated;
+    return (
+      <FieldShell id={fieldId} label={label} error={error} hint={hint}>
+        <select
+          ref={ref}
+          id={fieldId}
+          aria-invalid={Boolean(error)}
+          aria-describedby={error ? `${fieldId}-error` : undefined}
+          className={cx(control, error ? 'border-status-error' : 'border-line', className)}
+          {...props}
+        >
+          {children}
+        </select>
+      </FieldShell>
+    );
+  },
+);
+Select.displayName = 'Select';
