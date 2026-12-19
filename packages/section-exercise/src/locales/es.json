@@ -1,0 +1,10 @@
+{
+  "title": "Ejercicio físico",
+  "description": "Planes para cada nivel y un registro de tu propio progreso.",
+  "planned": [
+    "Planes de ejercicio por nivel",
+    "Detalle del plan",
+    "Registro de entrenamientos",
+    "Progreso personal"
+  ]
+}

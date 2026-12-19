@@ -1,0 +1,70 @@
+{
+  "app": {
+    "name": "Wellbeing Hub",
+    "proposal": "Propuesta",
+    "disclaimer": "Propuesta interna, no es material oficial de la empresa. Todas las personas y datos son ficticios.",
+    "skipToContent": "Saltar al contenido"
+  },
+  "nav": {
+    "home": "Inicio",
+    "admin": "Revisión de contenido",
+    "menu": "Menú principal"
+  },
+  "controls": {
+    "language": "Idioma",
+    "role": "Ver como",
+    "roles": { "user": "Colaborador", "admin": "Administrador" },
+    "theme": "Cambiar modo oscuro",
+    "reset": "Restablecer datos de demo",
+    "resetDone": "Se restablecieron los datos de demo"
+  },
+  "home": {
+    "greeting": "Hola, {{name}}",
+    "subtitle": "Así va tu bienestar esta semana.",
+    "score": "Índice de bienestar",
+    "scoreHint": "Basado en tu actividad en las cinco áreas",
+    "streak": "Racha activa",
+    "streakDays_one": "{{count}} día",
+    "streakDays_other": "{{count}} días",
+    "areas": "Tus áreas",
+    "suggestions": "Sugerencias para hoy",
+    "minutes": "{{count}} min",
+    "open": "Abrir"
+  },
+  "admin": {
+    "title": "Revisión de contenido",
+    "description": "Revisa el contenido de todas las áreas antes de que lo vean los colaboradores. Solo lo publicado es visible para ellos.",
+    "filter": "Estado",
+    "all": "Todos",
+    "columns": { "title": "Título", "area": "Área", "type": "Tipo", "status": "Estado", "actions": "Acciones" },
+    "submit": "Enviar a revisión",
+    "approve": "Publicar",
+    "unpublish": "Despublicar",
+    "delete": "Eliminar",
+    "empty": "No hay contenido con este estado"
+  },
+  "status": { "draft": "Borrador", "in_review": "En revisión", "published": "Publicado" },
+  "contentType": {
+    "resource": "Recurso",
+    "lesson": "Lección",
+    "meditation": "Meditación",
+    "recipe": "Receta",
+    "workout_plan": "Plan de ejercicio"
+  },
+  "section": {
+    "published": "Publicado para ti",
+    "empty": "Aún no hay nada publicado aquí",
+    "comingTitle": "Llega en la semana {{week}} del desarrollo"
+  },
+  "state": {
+    "loading": "Cargando…",
+    "error": "No pudimos cargar esto. Inténtalo de nuevo.",
+    "retry": "Reintentar"
+  },
+  "errors": {
+    "forbiddenTitle": "Esta página es para administradores",
+    "forbiddenText": "Cambia la vista a Administrador en el encabezado para verla.",
+    "notFoundTitle": "Página no encontrada",
+    "backHome": "Volver al inicio"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "wellnessScore": 72,
+  "streakDays": 5,
+  "sections": [
+    { "section": "mental-health", "progress": 60, "headline": { "en": "3 mood check-ins this week", "es": "3 registros de ánimo esta semana" } },
+    { "section": "exercise", "progress": 75, "headline": { "en": "3 of 4 workouts this week", "es": "3 de 4 entrenamientos esta semana" } },
+    { "section": "nutrition", "progress": 50, "headline": { "en": "Meals logged 4 of 7 days", "es": "Comidas registradas 4 de 7 días" } },
+    { "section": "meditation", "progress": 85, "headline": { "en": "5-day meditation streak", "es": "Racha de meditación de 5 días" } },
+    { "section": "finance", "progress": 40, "headline": { "en": "2 of 5 lessons completed", "es": "2 de 5 lecciones completadas" } }
+  ],
+  "suggestions": [
+    { "id": "s1", "section": "meditation", "minutes": 5, "title": { "en": "Breathing break before your next meeting", "es": "Pausa de respiración antes de tu próxima reunión" } },
+    { "id": "s2", "section": "exercise", "minutes": 15, "title": { "en": "Desk stretching routine", "es": "Rutina de estiramientos en el escritorio" } },
+    { "id": "s3", "section": "finance", "minutes": 10, "title": { "en": "Lesson: building an emergency fund", "es": "Lección: cómo crear un fondo de emergencia" } }
+  ]
+}

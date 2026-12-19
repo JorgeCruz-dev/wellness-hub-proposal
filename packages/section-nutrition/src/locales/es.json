@@ -1,0 +1,71 @@
+{
+  "title": "Nutrición",
+  "description": "Tu plan de comidas personal, tus metas diarias y sesiones con un nutriólogo.",
+  "tabs": { "myPlan": "Mi plan", "nutritionist": "Vista de nutriólogo" },
+  "start": {
+    "title": "Inicia tu consulta de nutrición",
+    "text": "Cuéntanos un poco sobre ti y tus objetivos. Un nutriólogo preparará un plan para ti.",
+    "cta": "Comenzar"
+  },
+  "consultation": {
+    "title": "Cuéntanos sobre ti",
+    "editTitle": "Actualiza tus datos",
+    "text": "Esto ayuda a nuestros nutriólogos a adaptar un plan a tu cuerpo y tus objetivos.",
+    "continue": "Continuar a la reservación"
+  },
+  "form": {
+    "age": "Edad (años)",
+    "weight": "Peso (kg)",
+    "height": "Estatura (cm)",
+    "reason": "¿Por qué quieres unirte al plan de nutrición?",
+    "reasonPlaceholder": "Ganar músculo, bajar de peso, tener más energía…",
+    "required": "Este campo es obligatorio",
+    "ageMin": "Debes tener al menos 16 años",
+    "invalid": "Ingresa un valor válido",
+    "reasonMin": "Agrega un poco más de detalle",
+    "cancel": "Cancelar",
+    "save": "Guardar cambios"
+  },
+  "book": {
+    "title": "Reserva una sesión con un nutriólogo",
+    "text": "Elige el día y la hora que mejor te convengan.",
+    "date": "Fecha",
+    "time": "Hora",
+    "hours": "Las sesiones son de lunes a viernes, de 8:00 a 18:00, y duran 45 minutos.",
+    "confirm": "Confirmar cita"
+  },
+  "profile": { "title": "Tu perfil", "edit": "Editar", "age": "Edad", "weight": "Peso", "height": "Estatura", "goal": "Tu objetivo" },
+  "bmi": {
+    "label": "IMC",
+    "underweight": "Bajo peso",
+    "normal": "Peso saludable",
+    "overweight": "Sobrepeso",
+    "obese": "Obesidad",
+    "unknown": "IMC no disponible"
+  },
+  "appointment": {
+    "title": "Tu sesión con el nutriólogo",
+    "none": "Aún no has reservado una sesión.",
+    "book": "Reservar sesión",
+    "reschedule": "Cambiar fecha",
+    "cancel": "Cancelar sesión"
+  },
+  "targets": { "title": "Metas diarias", "calories": "Calorías", "protein": "Proteína", "carbs": "Carbohidratos", "fats": "Grasas" },
+  "meals": {
+    "title": "Plan de comidas de hoy",
+    "breakfast": "Desayuno",
+    "lunch": "Comida",
+    "snack": "Colación",
+    "dinner": "Cena",
+    "note": "Plan inicial. Tu nutriólogo lo ajusta después de tu sesión."
+  },
+  "nutritionist": {
+    "title": "Próximas consultas",
+    "text_one": "{{count}} colaborador tiene una sesión reservada.",
+    "text_other": "{{count}} colaboradores tienen una sesión reservada.",
+    "filter": "Filtrar por IMC",
+    "all": "Todos",
+    "empty": "Ninguna consulta coincide con este filtro",
+    "saved": "Cambios guardados"
+  }
+}

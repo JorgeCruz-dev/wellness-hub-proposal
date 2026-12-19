@@ -1,0 +1,25 @@
+{
+  "consultations": [
+    { "id": 1, "weight": 65, "height": 165, "age": 28, "reason": "I want to build muscle and increase my stamina for a marathon.", "createdAt": "2026-12-01T16:00:00.000Z", "updatedAt": null },
+    { "id": 2, "weight": 90, "height": 180, "age": 35, "reason": "I am looking to lose weight and eat healthier overall.", "createdAt": "2026-12-03T18:20:00.000Z", "updatedAt": null },
+    { "id": 3, "weight": 82, "height": 175, "age": 42, "reason": "Need guidance on a specialized diet for improved energy levels.", "createdAt": "2026-12-08T15:45:00.000Z", "updatedAt": null }
+  ],
+  "appointments": [
+    { "id": "a1", "consultationId": 1, "employeeName": "Alice Johnson", "email": "alice.johnson@example.com", "date": "2027-01-11", "time": "10:00", "createdAt": "2026-12-01T16:05:00.000Z" },
+    { "id": "a2", "consultationId": 2, "employeeName": "Bob Smith", "email": "bob.smith@example.com", "date": "2027-01-12", "time": "14:30", "createdAt": "2026-12-03T18:25:00.000Z" },
+    { "id": "a3", "consultationId": 3, "employeeName": "Charlie Davis", "email": "charlie.davis@example.com", "date": "2027-01-13", "time": "09:15", "createdAt": "2026-12-08T15:50:00.000Z" }
+  ],
+  "mealPlan": {
+    "targets": { "calories": 2100, "proteinG": 140, "carbsG": 220, "fatsG": 65 },
+    "meals": [
+      { "id": "m1", "type": "breakfast", "time": "08:00", "kcal": 450,
+        "food": { "en": "Oatmeal with berries, protein powder and a tablespoon of peanut butter. Black coffee.", "es": "Avena con frutos rojos, proteína en polvo y una cucharada de crema de cacahuate. Café negro." } },
+      { "id": "m2", "type": "lunch", "time": "13:00", "kcal": 600,
+        "food": { "en": "Grilled chicken breast (150 g), quinoa (100 g) and steamed broccoli with olive oil.", "es": "Pechuga de pollo a la plancha (150 g), quinoa (100 g) y brócoli al vapor con aceite de oliva." } },
+      { "id": "m3", "type": "snack", "time": "16:30", "kcal": 350,
+        "food": { "en": "Greek yogurt with a handful of almonds and a sliced apple.", "es": "Yogur griego con un puñado de almendras y una manzana en rebanadas." } },
+      { "id": "m4", "type": "dinner", "time": "19:30", "kcal": 700,
+        "food": { "en": "Baked salmon (150 g), sweet potato mash and roasted asparagus.", "es": "Salmón al horno (150 g), puré de camote y espárragos asados." } }
+    ]
+  }
+}

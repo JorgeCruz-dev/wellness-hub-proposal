@@ -1,0 +1,4 @@
+[
+  { "id": "demo-user", "displayName": "Ana Torres", "jobTitle": "Software Engineer", "department": "Applications Development", "role": "user", "locale": "en", "avatarInitials": "AT" },
+  { "id": "demo-admin", "displayName": "Luis Ramírez", "jobTitle": "Wellness Program Lead", "department": "People Experience", "role": "admin", "locale": "en", "avatarInitials": "LR" }
+]

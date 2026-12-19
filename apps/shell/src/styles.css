@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+@import '@wellness/ui/tokens.css';
+
+/* Scan the shared and section packages for class names. */
+@source '../../../packages';
+
+html {
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline-color: var(--color-focus);
+}

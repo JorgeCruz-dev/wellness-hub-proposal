@@ -1,0 +1,20 @@
+[
+  { "id": "c1", "section": "mental-health", "type": "resource", "status": "published", "author": "Luis Ramírez", "createdAt": "2026-11-02T15:00:00.000Z",
+    "title": { "en": "Recognizing signs of burnout", "es": "Cómo reconocer las señales del agotamiento" },
+    "summary": { "en": "Common early signs and small steps that help.", "es": "Señales tempranas comunes y pequeños pasos que ayudan." } },
+  { "id": "c2", "section": "mental-health", "type": "resource", "status": "in_review", "author": "Luis Ramírez", "createdAt": "2026-12-10T16:30:00.000Z",
+    "title": { "en": "Setting boundaries when working remotely", "es": "Cómo poner límites al trabajar en remoto" },
+    "summary": { "en": "Practical habits to separate work and home.", "es": "Hábitos prácticos para separar el trabajo y el hogar." } },
+  { "id": "c3", "section": "exercise", "type": "workout_plan", "status": "published", "author": "Luis Ramírez", "createdAt": "2026-11-15T14:00:00.000Z",
+    "title": { "en": "Beginner strength: 3 days a week", "es": "Fuerza para principiantes: 3 días por semana" },
+    "summary": { "en": "Bodyweight sessions of 25 minutes.", "es": "Sesiones de 25 minutos con tu propio peso." } },
+  { "id": "c4", "section": "nutrition", "type": "recipe", "status": "draft", "author": "Luis Ramírez", "createdAt": "2026-12-12T18:00:00.000Z",
+    "title": { "en": "High-protein breakfast bowl", "es": "Bowl de desayuno alto en proteína" },
+    "summary": { "en": "Ready in 10 minutes, 25 g of protein.", "es": "Listo en 10 minutos, 25 g de proteína." } },
+  { "id": "c5", "section": "meditation", "type": "meditation", "status": "published", "author": "Luis Ramírez", "createdAt": "2026-10-20T13:00:00.000Z",
+    "title": { "en": "5-minute focus reset", "es": "Reinicio de enfoque de 5 minutos" },
+    "summary": { "en": "A short guided breathing session.", "es": "Una breve sesión guiada de respiración." } },
+  { "id": "c6", "section": "finance", "type": "lesson", "status": "in_review", "author": "Luis Ramírez", "createdAt": "2026-12-14T17:45:00.000Z",
+    "title": { "en": "Building an emergency fund", "es": "Cómo crear un fondo de emergencia" },
+    "summary": { "en": "How much to save and where to keep it.", "es": "Cuánto ahorrar y dónde guardarlo." } }
+]

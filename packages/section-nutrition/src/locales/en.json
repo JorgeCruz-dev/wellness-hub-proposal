@@ -1,0 +1,71 @@
+{
+  "title": "Nutrition",
+  "description": "Your personal meal plan, daily targets and sessions with a nutritionist.",
+  "tabs": { "myPlan": "My plan", "nutritionist": "Nutritionist view" },
+  "start": {
+    "title": "Start your nutrition consultation",
+    "text": "Tell us a bit about yourself and your goals. A nutritionist will prepare a plan for you.",
+    "cta": "Get started"
+  },
+  "consultation": {
+    "title": "Tell us about yourself",
+    "editTitle": "Update your details",
+    "text": "This helps our nutritionists tailor a plan to your body and goals.",
+    "continue": "Continue to booking"
+  },
+  "form": {
+    "age": "Age (years)",
+    "weight": "Weight (kg)",
+    "height": "Height (cm)",
+    "reason": "Why do you want to join the nutrition plan?",
+    "reasonPlaceholder": "Build muscle, lose weight, have more energy…",
+    "required": "This field is required",
+    "ageMin": "You must be at least 16",
+    "invalid": "Please enter a valid value",
+    "reasonMin": "Please add a bit more detail",
+    "cancel": "Cancel",
+    "save": "Save changes"
+  },
+  "book": {
+    "title": "Book a session with a nutritionist",
+    "text": "Pick a day and time that works for you.",
+    "date": "Date",
+    "time": "Time",
+    "hours": "Sessions run Monday to Friday, 8:00 to 18:00, and last 45 minutes.",
+    "confirm": "Confirm appointment"
+  },
+  "profile": { "title": "Your profile", "edit": "Edit", "age": "Age", "weight": "Weight", "height": "Height", "goal": "Your goal" },
+  "bmi": {
+    "label": "BMI",
+    "underweight": "Underweight",
+    "normal": "Healthy weight",
+    "overweight": "Overweight",
+    "obese": "Obesity",
+    "unknown": "BMI not available"
+  },
+  "appointment": {
+    "title": "Your nutritionist session",
+    "none": "You haven't booked a session yet.",
+    "book": "Book a session",
+    "reschedule": "Reschedule",
+    "cancel": "Cancel session"
+  },
+  "targets": { "title": "Daily targets", "calories": "Calories", "protein": "Protein", "carbs": "Carbs", "fats": "Fats" },
+  "meals": {
+    "title": "Today's meal plan",
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "snack": "Snack",
+    "dinner": "Dinner",
+    "note": "Starter plan. Your nutritionist adjusts it after your session."
+  },
+  "nutritionist": {
+    "title": "Upcoming consultations",
+    "text_one": "{{count}} employee has a session booked.",
+    "text_other": "{{count}} employees have a session booked.",
+    "filter": "Filter by BMI",
+    "all": "All",
+    "empty": "No consultations match this filter",
+    "saved": "Changes saved"
+  }
+}

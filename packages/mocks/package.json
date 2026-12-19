@@ -1,0 +1,12 @@
+{
+  "name": "@wellness/mocks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./browser": "./src/browser.ts", "./store": "./src/store.ts" },
+  "dependencies": {
+    "@wellness/contracts": "workspace:*",
+    "msw": "^3.0.11",
+    "zod": "^4.6.7"
+  }
+}

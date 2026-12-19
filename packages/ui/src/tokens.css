@@ -1,0 +1,79 @@
+/*
+ * Design tokens taken from the company website's own theme stylesheet (2025 theme, "zodiak" tokens).
+ * Internal proposal: brand colors only, no logo.
+ * Every section uses these through Tailwind classes (bg-surface, text-ink, bg-brand-navy, ...): never hard-code a hex value.
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --wp-page: #ffffff;
+  --wp-surface: #ffffff;
+  --wp-surface-subtle: #f8fafc;
+  --wp-ink: #171a22;
+  --wp-ink-strong: #15011d;
+  --wp-ink-muted: #595e6a;
+  --wp-border: #c7ccd3;
+  --wp-action: #1d365a;
+  --wp-action-hover: #121a38;
+  --wp-action-ink: #ffffff;
+  --wp-link: #0070ad;
+  --wp-focus: #3573c0;
+}
+
+.dark {
+  --wp-page: #12151d;
+  --wp-surface: #1b1f27;
+  --wp-surface-subtle: #21252d;
+  --wp-ink: #f8fafc;
+  --wp-ink-strong: #ffffff;
+  --wp-ink-muted: #a6acb5;
+  --wp-border: #3c414a;
+  --wp-action: #ffffff;
+  --wp-action-hover: #e9edf3;
+  --wp-action-ink: #1d365a;
+  --wp-link: #12abdb;
+  --wp-focus: #72e7d6;
+}
+
+@theme inline {
+  --font-sans: 'Ubuntu', ui-sans-serif, system-ui, sans-serif;
+
+  /* Semantic, switch with light and dark mode */
+  --color-page: var(--wp-page);
+  --color-surface: var(--wp-surface);
+  --color-surface-subtle: var(--wp-surface-subtle);
+  --color-ink: var(--wp-ink);
+  --color-ink-strong: var(--wp-ink-strong);
+  --color-ink-muted: var(--wp-ink-muted);
+  --color-line: var(--wp-border);
+  --color-action: var(--wp-action);
+  --color-action-hover: var(--wp-action-hover);
+  --color-action-ink: var(--wp-action-ink);
+  --color-link: var(--wp-link);
+  --color-focus: var(--wp-focus);
+}
+
+@theme {
+  /* Brand (fixed) */
+  --color-brand-navy: #1d365a;
+  --color-brand-navy-hover: #121a38;
+  --color-brand-blue: #0070ad;
+  --color-brand-blue-active: #3573c0;
+  --color-brand-vibrant: #12abdb;
+  --color-brand-turquoise: #01d1d0;
+  --color-brand-ink: #15011d;
+
+  /* One accent per section, from the website's color scales */
+  --color-section-mental-health: #00ae9d;
+  --color-section-exercise: #f17817;
+  --color-section-nutrition: #43a063;
+  --color-section-meditation: #3573c0;
+  --color-section-finance: #12abdb;
+
+  /* Status */
+  --color-status-error: #c00036;
+  --color-status-success: #1e5631;
+  --color-status-warning: #9f500d;
+
+  --radius-card: 0.75rem;
+}

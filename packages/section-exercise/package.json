@@ -1,0 +1,15 @@
+{
+  "name": "@wellness/section-exercise",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@wellness/api-client": "workspace:*",
+    "@wellness/contracts": "workspace:*",
+    "@wellness/ui": "workspace:*",
+    "lucide-react": "^1.93.0",
+    "react-i18next": "^18.0.3"
+  },
+  "peerDependencies": { "react": "^19.3.0" }
+}

@@ -1,0 +1,70 @@
+{
+  "app": {
+    "name": "Wellbeing Hub",
+    "proposal": "Proposal",
+    "disclaimer": "Internal proposal, not official company material. All people and data are fictional.",
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "home": "Home",
+    "admin": "Content review",
+    "menu": "Main menu"
+  },
+  "controls": {
+    "language": "Language",
+    "role": "View as",
+    "roles": { "user": "Employee", "admin": "Admin" },
+    "theme": "Toggle dark mode",
+    "reset": "Reset demo data",
+    "resetDone": "Demo data was reset"
+  },
+  "home": {
+    "greeting": "Hi {{name}}",
+    "subtitle": "Here is how your wellbeing is going this week.",
+    "score": "Wellness score",
+    "scoreHint": "Based on your activity in the five areas",
+    "streak": "Active streak",
+    "streakDays_one": "{{count}} day",
+    "streakDays_other": "{{count}} days",
+    "areas": "Your areas",
+    "suggestions": "Suggested for today",
+    "minutes": "{{count}} min",
+    "open": "Open"
+  },
+  "admin": {
+    "title": "Content review",
+    "description": "Review content from every area before employees see it. Only published items are visible to employees.",
+    "filter": "Status",
+    "all": "All",
+    "columns": { "title": "Title", "area": "Area", "type": "Type", "status": "Status", "actions": "Actions" },
+    "submit": "Send to review",
+    "approve": "Publish",
+    "unpublish": "Unpublish",
+    "delete": "Delete",
+    "empty": "No content with this status"
+  },
+  "status": { "draft": "Draft", "in_review": "In review", "published": "Published" },
+  "contentType": {
+    "resource": "Resource",
+    "lesson": "Lesson",
+    "meditation": "Meditation",
+    "recipe": "Recipe",
+    "workout_plan": "Workout plan"
+  },
+  "section": {
+    "published": "Published for you",
+    "empty": "Nothing published here yet",
+    "comingTitle": "Coming in week {{week}} of the build"
+  },
+  "state": {
+    "loading": "Loading…",
+    "error": "We couldn't load this. Please try again.",
+    "retry": "Try again"
+  },
+  "errors": {
+    "forbiddenTitle": "This page is for admins",
+    "forbiddenText": "Switch the view to Admin in the header to see it.",
+    "notFoundTitle": "Page not found",
+    "backHome": "Back to home"
+  }
+}
