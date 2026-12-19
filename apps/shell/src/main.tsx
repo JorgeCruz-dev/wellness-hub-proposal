@@ -11,7 +11,7 @@ async function boot() {
   // Mock API is on unless VITE_USE_MOCKS=false (then requests go to VITE_API_BASE_URL).
   if (import.meta.env.VITE_USE_MOCKS !== 'false') {
     const { startMockApi } = await import('@wellness/mocks/browser');
-    await startMockApi();
+    await startMockApi({ serviceWorkerUrl: `${import.meta.env.BASE_URL}mockServiceWorker.js` });
   }
   await setupI18n();
   createRoot(document.getElementById('root')!).render(

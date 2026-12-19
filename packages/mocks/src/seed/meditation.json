@@ -1,0 +1,71 @@
+{
+  "sessions": [
+    {
+      "id": "m-box",
+      "category": "breathing",
+      "minutes": 3,
+      "breath": { "inhale": 4, "hold": 4, "exhale": 4 },
+      "title": { "en": "Box breathing", "es": "Respiración cuadrada" },
+      "description": { "en": "Equal counts in, hold and out. A quick reset before a meeting.", "es": "Mismo tiempo al inhalar, sostener y exhalar. Un reinicio rápido antes de una junta." },
+      "guidance": {
+        "en": ["Sit upright and relax your shoulders.", "Follow the circle with your breath.", "If your mind wanders, return to the count."],
+        "es": ["Siéntate derecho y relaja los hombros.", "Sigue el círculo con tu respiración.", "Si tu mente se distrae, vuelve a contar."]
+      }
+    },
+    {
+      "id": "m-focus",
+      "category": "focus",
+      "minutes": 5,
+      "breath": { "inhale": 4, "hold": 0, "exhale": 6 },
+      "title": { "en": "Focus before deep work", "es": "Enfoque antes del trabajo profundo" },
+      "description": { "en": "Settle your attention and choose one task for the next hour.", "es": "Calma tu atención y elige una sola tarea para la siguiente hora." },
+      "guidance": {
+        "en": ["Close other tabs and silence notifications.", "Notice the air at the tip of your nose.", "Name the one task you will do next.", "Picture yourself starting it calmly."],
+        "es": ["Cierra otras pestañas y silencia notificaciones.", "Nota el aire en la punta de tu nariz.", "Nombra la única tarea que harás después.", "Imagínate empezándola con calma."]
+      }
+    },
+    {
+      "id": "m-stress",
+      "category": "stress",
+      "minutes": 8,
+      "breath": { "inhale": 4, "hold": 2, "exhale": 6 },
+      "title": { "en": "Release work stress", "es": "Suelta el estrés del trabajo" },
+      "description": { "en": "A body scan with longer exhales to calm your nervous system.", "es": "Un recorrido corporal con exhalaciones largas para calmar tu sistema nervioso." },
+      "guidance": {
+        "en": ["Let your exhale be longer than your inhale.", "Relax your jaw and forehead.", "Drop your shoulders away from your ears.", "Soften your hands and belly.", "Notice what is calmer now."],
+        "es": ["Haz que tu exhalación dure más que tu inhalación.", "Relaja la mandíbula y la frente.", "Baja los hombros lejos de las orejas.", "Suaviza las manos y el abdomen.", "Nota qué está más tranquilo ahora."]
+      }
+    },
+    {
+      "id": "m-sleep",
+      "category": "sleep",
+      "minutes": 10,
+      "breath": { "inhale": 4, "hold": 7, "exhale": 8 },
+      "title": { "en": "Wind down for sleep", "es": "Prepárate para dormir" },
+      "description": { "en": "The 4-7-8 rhythm and a gentle review of your day.", "es": "El ritmo 4-7-8 y un repaso amable de tu día." },
+      "guidance": {
+        "en": ["Lie down and let the bed hold your weight.", "Breathe in for 4, hold for 7, out for 8.", "Recall one good moment from today.", "Let thoughts pass like clouds."],
+        "es": ["Acuéstate y deja que la cama sostenga tu peso.", "Inhala en 4, sostén en 7, exhala en 8.", "Recuerda un buen momento de hoy.", "Deja pasar los pensamientos como nubes."]
+      }
+    },
+    {
+      "id": "m-reset",
+      "category": "stress",
+      "minutes": 2,
+      "breath": { "inhale": 3, "hold": 0, "exhale": 5 },
+      "title": { "en": "Two-minute reset", "es": "Pausa de dos minutos" },
+      "description": { "en": "For a tense moment between calls.", "es": "Para un momento tenso entre llamadas." },
+      "guidance": {
+        "en": ["Put both feet on the floor.", "Take five slow breaths.", "Ask yourself what you need next."],
+        "es": ["Apoya ambos pies en el piso.", "Respira lento cinco veces.", "Pregúntate qué necesitas ahora."]
+      }
+    }
+  ],
+  "completions": [
+    { "daysAgo": 0, "sessionId": "m-box", "minutes": 3 },
+    { "daysAgo": 1, "sessionId": "m-focus", "minutes": 5 },
+    { "daysAgo": 2, "sessionId": "m-sleep", "minutes": 10 },
+    { "daysAgo": 3, "sessionId": "m-stress", "minutes": 8 },
+    { "daysAgo": 6, "sessionId": "m-reset", "minutes": 2 }
+  ]
+}

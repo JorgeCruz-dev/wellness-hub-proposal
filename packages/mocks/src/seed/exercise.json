@@ -1,0 +1,214 @@
+{
+  "plans": [
+    {
+      "id": "p-start",
+      "level": "beginner",
+      "weeks": 4,
+      "sessionsPerWeek": 3,
+      "minutesPerSession": 20,
+      "title": {
+        "en": "Get moving in 4 weeks",
+        "es": "Empieza a moverte en 4 semanas"
+      },
+      "description": {
+        "en": "Short walks and light strength work to build a habit without soreness.",
+        "es": "Caminatas cortas y fuerza ligera para crear el hábito sin dolor muscular."
+      },
+      "sessions": [
+        {
+          "title": {
+            "en": "Brisk walk",
+            "es": "Caminata rápida"
+          },
+          "activity": "walking",
+          "minutes": 20
+        },
+        {
+          "title": {
+            "en": "Bodyweight basics",
+            "es": "Ejercicios básicos con tu peso"
+          },
+          "activity": "strength",
+          "minutes": 20
+        },
+        {
+          "title": {
+            "en": "Stretch and mobility",
+            "es": "Estiramiento y movilidad"
+          },
+          "activity": "yoga",
+          "minutes": 20
+        }
+      ]
+    },
+    {
+      "id": "p-desk",
+      "level": "beginner",
+      "weeks": 2,
+      "sessionsPerWeek": 5,
+      "minutesPerSession": 10,
+      "title": {
+        "en": "Desk break routine",
+        "es": "Rutina de pausas activas"
+      },
+      "description": {
+        "en": "Ten-minute routines between meetings for neck, back and wrists.",
+        "es": "Rutinas de diez minutos entre juntas para cuello, espalda y muñecas."
+      },
+      "sessions": [
+        {
+          "title": {
+            "en": "Neck and shoulders",
+            "es": "Cuello y hombros"
+          },
+          "activity": "yoga",
+          "minutes": 10
+        },
+        {
+          "title": {
+            "en": "Back and hips",
+            "es": "Espalda y cadera"
+          },
+          "activity": "yoga",
+          "minutes": 10
+        },
+        {
+          "title": {
+            "en": "Stairs and walk",
+            "es": "Escaleras y caminata"
+          },
+          "activity": "walking",
+          "minutes": 10
+        }
+      ]
+    },
+    {
+      "id": "p-5k",
+      "level": "intermediate",
+      "weeks": 8,
+      "sessionsPerWeek": 3,
+      "minutesPerSession": 35,
+      "title": {
+        "en": "Couch to 5K",
+        "es": "De cero a 5K"
+      },
+      "description": {
+        "en": "Run and walk intervals that build up to a continuous 5 km run.",
+        "es": "Intervalos de trote y caminata hasta correr 5 km seguidos."
+      },
+      "sessions": [
+        {
+          "title": {
+            "en": "Run and walk intervals",
+            "es": "Intervalos de trote y caminata"
+          },
+          "activity": "running",
+          "minutes": 30
+        },
+        {
+          "title": {
+            "en": "Easy run",
+            "es": "Trote suave"
+          },
+          "activity": "running",
+          "minutes": 35
+        },
+        {
+          "title": {
+            "en": "Long run",
+            "es": "Trote largo"
+          },
+          "activity": "running",
+          "minutes": 40
+        }
+      ]
+    },
+    {
+      "id": "p-strength",
+      "level": "advanced",
+      "weeks": 6,
+      "sessionsPerWeek": 4,
+      "minutesPerSession": 45,
+      "title": {
+        "en": "Full-body strength",
+        "es": "Fuerza de cuerpo completo"
+      },
+      "description": {
+        "en": "Progressive strength training with one cardio day each week.",
+        "es": "Entrenamiento de fuerza progresivo con un día de cardio por semana."
+      },
+      "sessions": [
+        {
+          "title": {
+            "en": "Lower body",
+            "es": "Tren inferior"
+          },
+          "activity": "strength",
+          "minutes": 45
+        },
+        {
+          "title": {
+            "en": "Upper body",
+            "es": "Tren superior"
+          },
+          "activity": "strength",
+          "minutes": 45
+        },
+        {
+          "title": {
+            "en": "Cycling intervals",
+            "es": "Intervalos en bicicleta"
+          },
+          "activity": "cycling",
+          "minutes": 40
+        },
+        {
+          "title": {
+            "en": "Full body circuit",
+            "es": "Circuito de cuerpo completo"
+          },
+          "activity": "strength",
+          "minutes": 45
+        }
+      ]
+    }
+  ],
+  "workouts": [
+    {
+      "daysAgo": 0,
+      "activity": "walking",
+      "minutes": 25,
+      "intensity": "moderate"
+    },
+    {
+      "daysAgo": 1,
+      "activity": "strength",
+      "minutes": 20,
+      "intensity": "moderate"
+    },
+    {
+      "daysAgo": 2,
+      "activity": "yoga",
+      "minutes": 15,
+      "intensity": "light"
+    },
+    {
+      "daysAgo": 4,
+      "activity": "cycling",
+      "minutes": 40,
+      "intensity": "vigorous"
+    },
+    {
+      "daysAgo": 6,
+      "activity": "walking",
+      "minutes": 30,
+      "intensity": "moderate"
+    },
+    {
+      "daysAgo": 9,
+      "activity": "running",
+      "minutes": 25,
+      "intensity": "vigorous"
+    }
+  ]
+}

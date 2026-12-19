@@ -11,5 +11,5 @@ export const ExerciseSection: SectionDefinition = {
   accent: 'var(--color-section-exercise)',
   namespace: 'exercise',
   translations: { en, es },
-  Page: lazy(() => import('./ExercisePage')),
+  Page: lazy(() => import('./ExerciseSection')),
 };

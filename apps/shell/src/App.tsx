@@ -6,10 +6,14 @@ import { createQueryClient } from '@wellness/api-client';
 import { LoadingState } from '@wellness/ui';
 import { SessionProvider } from './session/SessionContext';
 import { RequirePermission } from './session/RequirePermission';
+import { RequireAuth } from './session/RequireAuth';
 import { AppLayout } from './layout/AppLayout';
 import { HomePage } from './pages/HomePage';
 import { AdminContentPage } from './pages/AdminContentPage';
 import { NotFoundPage } from './pages/ErrorPages';
+import { LandingPage } from './pages/LandingPage';
+import { LoginPage } from './pages/LoginPage';
+import { DemoIdpPage } from './pages/DemoIdpPage';
 import { sections } from './sections';
 
 function SectionFallback() {
@@ -22,8 +26,15 @@ export function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <SessionProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <Routes>
+            {/* Public pages */}
+            <Route path="welcome" element={<LandingPage />} />
+            <Route path="login" element={<LoginPage />} />
+            <Route path="login/sso" element={<DemoIdpPage />} />
+
+            {/* Signed-in app. Signed out, "/" shows the landing page and the rest asks to sign in. */}
+            <Route element={<RequireAuth />}>
             <Route element={<AppLayout />}>
               <Route index element={<HomePage />} />
               {sections.map(({ key, path, Page }) => (
@@ -46,6 +57,7 @@ export function App() {
                 }
               />
               <Route path="*" element={<NotFoundPage />} />
+            </Route>
             </Route>
           </Routes>
         </BrowserRouter>

@@ -11,5 +11,5 @@ export const MeditationSection: SectionDefinition = {
   accent: 'var(--color-section-meditation)',
   namespace: 'meditation',
   translations: { en, es },
-  Page: lazy(() => import('./MeditationPage')),
+  Page: lazy(() => import('./MeditationSection')),
 };
